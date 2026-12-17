@@ -1,72 +1,72 @@
 {
-  "lastUpdated": "2026-12-16T16:57:49.567Z",
+  "lastUpdated": "2026-12-17T12:44:40.607Z",
   "summary": {
     "topBrands": [
       [
         "Nikon",
-        47
+        38
       ],
       [
         "Fujifilm",
-        27
-      ],
-      [
-        "Canon",
-        26
-      ],
-      [
-        "Sony",
-        23
-      ],
-      [
-        "Leica",
-        13
+        28
       ],
       [
         "Hasselblad",
-        13
+        26
       ],
       [
-        "Blackmagic",
-        10
+        "Canon",
+        21
+      ],
+      [
+        "Sony",
+        16
+      ],
+      [
+        "Leica",
+        12
       ],
       [
         "ARRI",
-        9
+        10
+      ],
+      [
+        "Sigma",
+        10
       ]
     ],
     "topHardware": [
       [
         "camera",
-        163
+        140
       ],
       [
         "lens",
-        52
+        61
       ],
       [
         "light",
-        33
+        48
       ],
       [
         "sensor",
-        26
+        20
+      ],
+      [
+        "Lightroom",
+        16
+      ],
+      [
+        "DSLR",
+        16
       ],
       [
         "mount",
-        18
+        15
       ],
       [
-        "mirrorless",
-        14
-      ],
-      [
-        "full-frame",
+        "Photoshop",
         13
-      ],
-      [
-        "firmware",
-        12
       ]
     ],
     "totalArticles": 215,
@@ -94,7 +94,7 @@
       },
       "brandMatches": 4,
       "hardwareMatches": 18,
-      "score": 83.5052640316358
+      "score": 83.23053007330248
     },
     {
       "title": "The latest Nikon news",
@@ -112,7 +112,7 @@
       },
       "brandMatches": 9,
       "hardwareMatches": 4,
-      "score": 67.34418378472222
+      "score": 67.06944982638889
     },
     {
       "title": "Blackmagic Design DaVinci Resolve 21.2.2",
@@ -131,7 +131,7 @@
       },
       "brandMatches": 6,
       "hardwareMatches": 7,
-      "score": 61.599453842592595
+      "score": 61.324719888117286
     },
     {
       "title": "What else is new?",
@@ -152,30 +152,186 @@
       },
       "brandMatches": 7,
       "hardwareMatches": 5,
-      "score": 60.852914494598764
+      "score": 60.578180536265435
     },
     {
-      "title": "Canon EOS R50 V Mirrorless Camera on sale for $469 USD",
-      "link": "https://www.newsshooter.com/2026/12/14/canon-eos-r50-v-mirrorless-camera-on-sale-for-469-usd/",
-      "date": "Mon, 14 Dec 2026 23:48:38 +0000",
-      "description": "The Canon EOS R50 V Mirrorless Camera is on sale for $469 USD, which is a sizable discount of $250 USD. Key features The Canon EOS R50 V Mirrorless Camera adds UHD 4K60p recording, a vertical tripod mount, and other video-friendly features from the Cinema EOS line to a sleek, brick-like body redesigned to elevate ... Read more The post Canon EOS R50 V Mirrorless Camera on sale for $469 USD appeared first on Newsshooter.",
-      "source": "Newsshooter",
-      "sourceWeight": 1.1,
+      "title": "Best Fujifilm cameras to buy in 2027: retro-styled mirrorless and compact cameras to give you the Fujifilm look",
+      "link": "https://amateurphotographer.com/buying-advice/best-fujifilm-cameras-to-buy/",
+      "date": "Tue, 15 Dec 2026 17:17:00 +0000",
+      "description": "The best Fujifilm cameras are sublime for photography and video alike. Sam Kieldsen and the AP team select the best we've tested. The post Best Fujifilm cameras to buy in 2027: retro-styled mirrorless and compact cameras to give you the Fujifilm look appeared first on Amateur Photographer.",
+      "source": "Amateur Photographer",
+      "sourceWeight": 1,
       "brandCounts": {
-        "Canon": 4
+        "Fujifilm": 5
       },
       "hardwareCounts": {
-        "camera": 4,
-        "mirrorless": 4,
-        "tripod": 1,
-        "mount": 1
+        "camera": 5,
+        "mirrorless": 2
       },
-      "brandMatches": 4,
-      "hardwareMatches": 10,
-      "score": 60.52842760802469
+      "brandMatches": 5,
+      "hardwareMatches": 7,
+      "score": 56.39637111882716
     }
   ],
   "articles": [
+    {
+      "title": "Nan Goldin’s Photography is Being Plastered on Billboards Across the UK",
+      "link": "https://petapixel.com/2026/12/17/nan-goldins-photography-is-being-plastered-on-billboards-across-the-uk/",
+      "date": "Thu, 17 Dec 2026 10:10:33 +0000",
+      "description": "Nan Goldin, a photographer best known for intensely personal and candid images, is exhibiting her work on billboards across the U.K. [Read More]",
+      "source": "PetaPixel",
+      "sourceWeight": 1.3,
+      "brandCounts": {},
+      "hardwareCounts": {},
+      "brandMatches": 0,
+      "hardwareMatches": 0,
+      "score": 11.264322519290126
+    },
+    {
+      "title": "Meta Adds Two New Image Generation Models to Its Many Apps",
+      "link": "https://petapixel.com/2026/12/17/meta-adds-two-new-image-generation-models-to-its-many-apps/",
+      "date": "Thu, 17 Dec 2026 08:33:17 +0000",
+      "description": "Meta has added two new AI models that expand the image and video generation capabilities of its Muse AI agent. [Read More]",
+      "source": "PetaPixel",
+      "sourceWeight": 1.3,
+      "brandCounts": {},
+      "hardwareCounts": {},
+      "brandMatches": 0,
+      "hardwareMatches": 0,
+      "score": 11.241807087191358
+    },
+    {
+      "title": "Apple Vision Pro Labeled a ‘Dead Product’ as Inventory Runs Lows",
+      "link": "https://petapixel.com/2026/12/16/apple-vision-pro-labeled-a-dead-product-as-inventory-runs-lows/",
+      "date": "Thu, 17 Dec 2026 07:38:15 +0000",
+      "description": "The Apple Vision Pro is no longer available for online order and in-store pickup at 99% of Apple stores across the United States, with the future of the VR headset now looking precarious. [Read More]",
+      "source": "PetaPixel",
+      "sourceWeight": 1.3,
+      "brandCounts": {
+        "Apple": 3
+      },
+      "hardwareCounts": {},
+      "brandMatches": 3,
+      "hardwareMatches": 0,
+      "score": 26.229067889660495
+    },
+    {
+      "title": "Which Tamron Zoom Lens Should You Buy This Holiday Season?",
+      "link": "https://petapixel.com/2026/12/16/which-tamron-zoom-lens-should-you-buy-this-holiday-season/",
+      "date": "Wed, 16 Dec 2026 22:39:02 +0000",
+      "description": "The holidays are a time when photographers begin thinking about where their photography will take them in the new year. It also brings up questions about their camera kit and what they might need. Whether it's packing lighter for an upcoming trip, a zoom lens fast enough for their kids' basketball games, or a wide angle that can help improve their astrophotography, there’s no shortage of lenses to choose from. This guide will narrow down which Tamron lenses are right for you. [Read More]",
+      "source": "PetaPixel",
+      "sourceWeight": 1.3,
+      "brandCounts": {
+        "Tamron": 2
+      },
+      "hardwareCounts": {
+        "camera": 1,
+        "lens": 4,
+        "light": 1
+      },
+      "brandMatches": 2,
+      "hardwareMatches": 6,
+      "score": 39.10424921682098
+    },
+    {
+      "title": "Shoten Kobo’s New Leica M to Fujifilm X and GFX Adapters Look Premium",
+      "link": "https://petapixel.com/2026/12/16/shoten-kobos-new-leica-m-to-fujifilm-x-and-gfx-adapters-look-premium/",
+      "date": "Wed, 16 Dec 2026 22:20:22 +0000",
+      "description": "Fujifilm photographers of all kinds have a new way to use Leica M-mount lenses thanks to Shoten Kobo Co., Ltd. [Read More]",
+      "source": "PetaPixel",
+      "sourceWeight": 1.3,
+      "brandCounts": {
+        "Fujifilm": 2,
+        "Leica": 2
+      },
+      "hardwareCounts": {
+        "lens": 1,
+        "mount": 1,
+        "adapter": 1
+      },
+      "brandMatches": 4,
+      "hardwareMatches": 3,
+      "score": 40.099928229166665
+    },
+    {
+      "title": "NYT and Reuters File Lawsuit Against FAA Challenging Drone Restrictions on US-Mexico Border",
+      "link": "https://petapixel.com/2026/12/16/nyt-and-reuters-file-lawsuit-against-faa-challenging-drone-restrictions-on-us-mexico-border/",
+      "date": "Wed, 16 Dec 2026 22:00:37 +0000",
+      "description": "Five media organizations, including the New York Times, Reuters, El Paso Matters and the Border Chronicle, have filed a lawsuit challenging federal restrictions on drone flights along the U.S.-Mexico border. [Read More]",
+      "source": "PetaPixel",
+      "sourceWeight": 1.3,
+      "brandCounts": {},
+      "hardwareCounts": {
+        "drone": 2,
+        "light": 1
+      },
+      "brandMatches": 0,
+      "hardwareMatches": 3,
+      "score": 20.095356469907408
+    },
+    {
+      "title": "Modular Power Bank Lets You Choose Between Power and Portability",
+      "link": "https://petapixel.com/2026/12/16/modular-power-bank-lets-you-choose-between-power-and-portability/",
+      "date": "Wed, 16 Dec 2026 21:00:08 +0000",
+      "description": "Power banks are useful, but higher capacity usually means a bulkier, heavier charger. The TROZK T3 takes a different approach with three detachable battery modules that combine into a 15,000mAh power bank or split into smaller setups for everyday carry. [Read More]",
+      "source": "PetaPixel",
+      "sourceWeight": 1.3,
+      "brandCounts": {},
+      "hardwareCounts": {
+        "battery": 1
+      },
+      "brandMatches": 0,
+      "hardwareMatches": 1,
+      "score": 14.08135569830247
+    },
+    {
+      "title": "PolarPro’s New LiteChaser II iPhone Filters Have a Strength Dial",
+      "link": "https://petapixel.com/2026/12/16/polarpros-new-litechaser-ii-iphone-filters-have-a-strength-dial/",
+      "date": "Wed, 16 Dec 2026 19:00:29 +0000",
+      "description": "PolarPro is updating its LiteChaser iPhone camera filter system with Edition II, a new generation featuring a more compact square frame and an integrated side dial for adjusting effects on the fly. [Read More]",
+      "source": "PetaPixel",
+      "sourceWeight": 1.3,
+      "brandCounts": {},
+      "hardwareCounts": {
+        "camera": 1,
+        "filter": 2
+      },
+      "brandMatches": 0,
+      "hardwareMatches": 3,
+      "score": 20.053658939043213
+    },
+    {
+      "title": "Timex Is Selling You the Idea of an Analog Life Using AI Slop",
+      "link": "https://petapixel.com/2026/12/16/timex-is-selling-you-the-idea-of-an-analog-life-using-ai-slop/",
+      "date": "Wed, 16 Dec 2026 18:00:36 +0000",
+      "description": "In a move dripping with irony, global watch brand Timex has launched a new \"Analog Life\" campaign that is anything but analog and looks to instead be nearly entirely made up of AI-generated visuals. [Read More]",
+      "source": "PetaPixel",
+      "sourceWeight": 1.3,
+      "brandCounts": {},
+      "hardwareCounts": {},
+      "brandMatches": 0,
+      "hardwareMatches": 0,
+      "score": 11.039797056327162
+    },
+    {
+      "title": "Godox’s Compact $49 Thermal Printer Prints Stickers, Labels, and More",
+      "link": "https://petapixel.com/2026/12/16/godoxs-compact-49-thermal-printer-prints-stickers-labels-and-more/",
+      "date": "Wed, 16 Dec 2026 17:37:40 +0000",
+      "description": "Godox is expanding beyond lighting with the P300, a compact black-and-white thermal printer designed to turn smartphone photos into physical prints, stickers, and labels. Priced at $49, the ink-free thermal printer offers creative features such as batch printing and the ability to assemble multiple prints into a larger image. [Read More]",
+      "source": "PetaPixel",
+      "sourceWeight": 1.3,
+      "brandCounts": {
+        "Godox": 2
+      },
+      "hardwareCounts": {
+        "printer": 3,
+        "light": 1
+      },
+      "brandMatches": 2,
+      "hardwareMatches": 4,
+      "score": 33.03448841435185
+    },
     {
       "title": "How Two Producers Run Multiple OBSBOT Cameras at Live Events",
       "link": "https://petapixel.com/2026/12/16/how-two-producers-run-multiple-obsbot-cameras-at-live-events/",
@@ -189,7 +345,7 @@
       },
       "brandMatches": 0,
       "hardwareMatches": 2,
-      "score": 17.299882098765433
+      "score": 17.025148136574074
     },
     {
       "title": "Adobe Adds Generative AI Kill Switch to Lightroom and Photoshop",
@@ -206,7 +362,7 @@
       },
       "brandMatches": 0,
       "hardwareMatches": 6,
-      "score": 29.274612037037038
+      "score": 28.99987807484568
     },
     {
       "title": "Sony a7 IV Has a Security Flaw That Could Allow Camera Authentication Keys to Be Stolen",
@@ -223,7 +379,7 @@
       },
       "brandMatches": 2,
       "hardwareMatches": 1,
-      "score": 24.27134814814815
+      "score": 23.99661418595679
     },
     {
       "title": "Michigan Sues Meta Over Profits From Scam Ads on Facebook and Instagram",
@@ -236,7 +392,7 @@
       "hardwareCounts": {},
       "brandMatches": 0,
       "hardwareMatches": 0,
-      "score": 11.253412191358025
+      "score": 10.978678229166666
     },
     {
       "title": "Zendaya Sends Price of Little-Known Canon Film Camera Soaring After Vogue Video",
@@ -255,165 +411,54 @@
       },
       "brandMatches": 3,
       "hardwareMatches": 2,
-      "score": 32.24614367283951
+      "score": 31.97140971064815
     },
     {
-      "title": "7-Eleven Store in China Becomes Tourist Photo Spot After Installing Mount Fuji Backdrop",
-      "link": "https://petapixel.com/2026/12/16/7-eleven-store-in-china-becomes-tourist-photo-spot-after-installing-mount-fuji-backdrop/",
-      "date": "Wed, 16 Dec 2026 12:46:29 +0000",
-      "description": "A 7-Eleven in China has become a popular tourist photo spot after installing a cloth backdrop of Mount Fuji behind it -- to imitate the famous Lawson convenience store in Japan. [Read More]",
-      "source": "PetaPixel",
-      "sourceWeight": 1.3,
-      "brandCounts": {},
-      "hardwareCounts": {
-        "mount": 2
+      "title": "Samsung’s tiny P7 Wander SSD solves some problems for creators, but not the biggest one: price",
+      "link": "https://www.dpreview.com/news/samsungs-tiny-p7-wander-ssd-solves-some-problems-for-creators-but-not-the-biggest-one-price/",
+      "date": "Thu, 17 Dec 2026 01:55:58 +0000",
+      "description": "It's designed to be mounted to a laptop or phone, no tape required.",
+      "source": "DPReview",
+      "sourceWeight": 1.5,
+      "brandCounts": {
+        "Samsung": 1
       },
-      "brandMatches": 0,
-      "hardwareMatches": 2,
-      "score": 17.241818827160493
-    },
-    {
-      "title": "There’s a DSLR Camera in GTA VI – Here’s How You Get It",
-      "link": "https://petapixel.com/2026/12/16/theres-a-dslr-camera-in-gta-vi-heres-how-you-get-it/",
-      "date": "Wed, 16 Dec 2026 11:46:46 +0000",
-      "description": "Grand Theft Auto VI is one of the largest, most complex, and most richly textured games that's ever been released, and even though it's been out for almost a month now, people are still discovering Easter eggs hidden throughoutn Vice City. [Read More]",
-      "source": "PetaPixel",
-      "sourceWeight": 1.3,
-      "brandCounts": {},
       "hardwareCounts": {
-        "camera": 1,
-        "DSLR": 1
+        "mount": 1,
+        "SSD": 1
       },
-      "brandMatches": 0,
+      "brandMatches": 1,
       "hardwareMatches": 2,
-      "score": 17.22799552469136
+      "score": 22.349835636574074
     },
     {
-      "title": "Man Arrested for Sharing AI Image That Prompted University Lockdown",
-      "link": "https://petapixel.com/2026/12/16/man-arrested-for-sharing-ai-image-that-prompted-university-lockdown/",
-      "date": "Wed, 16 Dec 2026 10:47:39 +0000",
-      "description": "A man has been arrested for sharing an AI-generated image of a person with a rifle that led to the lockdown of a U.S. university last month. [Read More]",
-      "source": "PetaPixel",
-      "sourceWeight": 1.3,
+      "title": "What 2026 photography gear excited you most?",
+      "link": "https://www.dpreview.com/articles/what-2026-photography-gear-excited-you-most/",
+      "date": "Wed, 16 Dec 2026 19:55:21 +0000",
+      "description": "GAS (Gear Acquisition Syndrome) is real. What excited you this year to consider getting?",
+      "source": "DPReview",
+      "sourceWeight": 1.5,
       "brandCounts": {},
       "hardwareCounts": {},
       "brandMatches": 0,
       "hardwareMatches": 0,
-      "score": 11.214311111111112
+      "score": 11.26635955632716
     },
     {
-      "title": "OM System in 2026: We Need More Than This",
-      "link": "https://petapixel.com/2026/12/15/om-system-in-2026-we-need-more-than-this/",
-      "date": "Tue, 15 Dec 2026 22:30:44 +0000",
-      "description": "OM System had a very quiet year. In fairness, the one new camera the company released is worth celebrating, but is one new camera enough? I think not. [Read More]",
-      "source": "PetaPixel",
-      "sourceWeight": 1.3,
-      "brandCounts": {
-        "OM System": 2
-      },
-      "hardwareCounts": {
-        "camera": 2
-      },
-      "brandMatches": 2,
-      "hardwareMatches": 2,
-      "score": 27.043728549382717
-    },
-    {
-      "title": "10 Gifts for Photographers Under $100 That Beat a Lens Mug",
-      "link": "https://petapixel.com/2026/12/15/10-gifts-for-photographers-under-100-that-beat-a-lens-mug/",
-      "date": "Tue, 15 Dec 2026 21:47:42 +0000",
-      "description": "Every photographer knows the lens-shaped coffee mug. At some point, it becomes an unofficial rite of passage, whether they actually wanted one or not. Yet there are far more interesting ways to celebrate someone's love of photography. We found 10 gifts under $100 that are creative, practical, and much less likely to end up gathering dust on a shelf. [Read More]",
-      "source": "PetaPixel",
-      "sourceWeight": 1.3,
-      "brandCounts": {},
-      "hardwareCounts": {
-        "lens": 2
-      },
-      "brandMatches": 0,
-      "hardwareMatches": 2,
-      "score": 17.03376712962963
-    },
-    {
-      "title": "RØDE NTH-50 Wireless Headphones Review: Mostly Hits the High Notes",
-      "link": "https://petapixel.com/2026/12/15/rode-nth-50-wireless-headphones-review-mostly-hits-the-high-notes/",
-      "date": "Tue, 15 Dec 2026 20:14:25 +0000",
-      "description": "These days, RØDE is most well known for its wireless lav microphones, which are among the best in the industry, but for the past several years my favorite product from them has been their wired NTH-100 headphones. Now, for the first time, RØDE has a wireless option in the NTH-50 Wireless. [Read More]",
-      "source": "PetaPixel",
-      "sourceWeight": 1.3,
-      "brandCounts": {},
-      "hardwareCounts": {
-        "microphone": 1
-      },
-      "brandMatches": 0,
-      "hardwareMatches": 1,
-      "score": 14.0121737654321
-    },
-    {
-      "title": "What Xiaomi and Leica Have Learned From Each Other About Photography",
-      "link": "https://petapixel.com/2026/12/15/what-xiaomi-and-leica-have-learned-from-each-other-about-photography/",
-      "date": "Tue, 15 Dec 2026 20:00:48 +0000",
-      "description": "Xiaomi and Leica started working together in 2021 with the goal of pairing a phone maker’s fast product cycle with a century of photographic heritage. Now, several devices later, executives from both companies say the collaboration is expanding beyond lenses and sensors into image style, AI, and deciding what not to build. [Read More]",
-      "source": "PetaPixel",
-      "sourceWeight": 1.3,
-      "brandCounts": {
-        "Leica": 2
-      },
-      "hardwareCounts": {
-        "lens": 1,
-        "sensor": 1
-      },
-      "brandMatches": 2,
-      "hardwareMatches": 2,
-      "score": 27.00902175925926
-    },
-    {
-      "title": "Upscale to 4K, Denoise, Deblur, and Restore Old or Low-Light Videos With Aiarty",
-      "link": "https://petapixel.com/2026/12/15/upscale-to-4k-denoise-deblur-and-restore-old-or-low-light-videos-with-aiarty/",
-      "date": "Tue, 15 Dec 2026 19:18:00 +0000",
-      "description": "A 720p portrait clip can fall short once it lands on a 4K timeline. So can footage recorded in dim light at ISO 6400 (a high light-sensitivity setting that often brings visible noise), a shot that was cropped a little too hard, or a family video from an early digital camera. Enlarging those clips to fill the frame cannot recover detail the camera never captured, and it will not necessarily remove noise or correct softness. [Read More]",
-      "source": "PetaPixel",
-      "sourceWeight": 1.3,
+      "title": "Readers’ Choice Awards 2026: Vote for the best cameras and lenses of the year",
+      "link": "https://www.dpreview.com/archive/readers-choice-awards-2026-voting-opens/",
+      "date": "Wed, 16 Dec 2026 19:13:38 +0000",
+      "description": "Polls for the best prime lens, zoom lens and camera close Dec. 26, and the winners will go head to head for Product of the Year.",
+      "source": "DPReview",
+      "sourceWeight": 1.5,
       "brandCounts": {},
       "hardwareCounts": {
         "camera": 2,
-        "light": 3
+        "lens": 3
       },
       "brandMatches": 0,
       "hardwareMatches": 5,
-      "score": 25.999114351851855
-    },
-    {
-      "title": "This Film-Loving iPhone Camera App Simulates 14.7 Billion Silver Halide Crystals",
-      "link": "https://petapixel.com/2026/12/15/this-film-loving-iphone-camera-app-simulates-14-7-billion-silver-halide-crystals/",
-      "date": "Tue, 15 Dec 2026 19:00:44 +0000",
-      "description": "A new iPhone photography app takes an unusually literal approach to film emulation. Called AaronFilm, it recreates the physical process of analog film exposure and development by simulating 14.7 billion individual silver halide crystals. [Read More]",
-      "source": "PetaPixel",
-      "sourceWeight": 1.3,
-      "brandCounts": {},
-      "hardwareCounts": {
-        "camera": 1
-      },
-      "brandMatches": 0,
-      "hardwareMatches": 1,
-      "score": 13.995117438271606
-    },
-    {
-      "title": "Mr. Ding Teases Contax G to Panasonic L-Mount Adapter",
-      "link": "https://petapixel.com/2026/12/15/mr-ding-teases-contax-g-to-panasonic-l-mount-adapter/",
-      "date": "Tue, 15 Dec 2026 18:00:53 +0000",
-      "description": "Mr. Ding Studio has been busy with Contax G developments lately, including a new teaser for a Contax G to Panasonic L-Mount adapter. [Read More]",
-      "source": "PetaPixel",
-      "sourceWeight": 1.3,
-      "brandCounts": {
-        "Panasonic": 2
-      },
-      "hardwareCounts": {
-        "mount": 2,
-        "adapter": 2
-      },
-      "brandMatches": 2,
-      "hardwareMatches": 4,
-      "score": 32.98126327160494
+      "score": 26.256702920524692
     },
     {
       "title": "Canon G7 X III and Fujifilm X100VI crash Lensrentals’ 2026 top 20",
@@ -432,7 +477,7 @@
       },
       "brandMatches": 2,
       "hardwareMatches": 3,
-      "score": 30.491216975308642
+      "score": 30.216483013117283
     },
     {
       "title": "Adobe will let you turn off Photoshop and Lightroom’s generative AI features with a single click",
@@ -449,7 +494,7 @@
       },
       "brandMatches": 0,
       "hardwareMatches": 3,
-      "score": 20.458836574074077
+      "score": 20.184102611882714
     },
     {
       "title": "We dug into Fujifilm X-T6 autofocus with over 2000 shots, and think we’ve discovered why reviews disagree",
@@ -467,7 +512,7 @@
       },
       "brandMatches": 1,
       "hardwareMatches": 2,
-      "score": 22.458836574074077
+      "score": 22.184102611882714
     },
     {
       "title": "DaVinci Resolve is now an even more powerful photo tool for Nikon shooters",
@@ -485,7 +530,7 @@
       },
       "brandMatches": 2,
       "hardwareMatches": 2,
-      "score": 27.243558796296295
+      "score": 26.96882483410494
     },
     {
       "title": "NASA burns up retired Nikon DSLRs in Earth’s atmosphere rather than return them",
@@ -503,7 +548,7 @@
       },
       "brandMatches": 1,
       "hardwareMatches": 2,
-      "score": 22.234592746913577
+      "score": 21.959858784722222
     },
     {
       "title": "Insta360’s Toast puts your photos on a palm-sized, six-color E Ink frame",
@@ -518,7 +563,7 @@
       "hardwareCounts": {},
       "brandMatches": 1,
       "hardwareMatches": 0,
-      "score": 16.22850478395062
+      "score": 15.953770821759258
     },
     {
       "title": "Sony shooters now have a stylish, blazing fast card reader option from OWC",
@@ -533,7 +578,7 @@
       "hardwareCounts": {},
       "brandMatches": 1,
       "hardwareMatches": 0,
-      "score": 16.19604336419753
+      "score": 15.921309402006173
     },
     {
       "title": "Nikon’s SnapBridge app tested: How well does it actually work?",
@@ -548,7 +593,7 @@
       "hardwareCounts": {},
       "brandMatches": 2,
       "hardwareMatches": 0,
-      "score": 21.182054166666667
+      "score": 20.907320204475308
     },
     {
       "title": "Our favorite reader photos of 2026",
@@ -561,7 +606,7 @@
       "hardwareCounts": {},
       "brandMatches": 0,
       "hardwareMatches": 0,
-      "score": 11.1410125
+      "score": 10.866278537808642
     },
     {
       "title": "DPReview Awards 2026: A $799 lens is Product of the Year, plus every other winner",
@@ -581,7 +626,7 @@
       },
       "brandMatches": 3,
       "hardwareMatches": 3,
-      "score": 34.922841203703705
+      "score": 34.64810724151235
     },
     {
       "title": "Jason Momoa collects Leicas. Now he’s advising a marketplace for used cameras",
@@ -598,7 +643,7 @@
       },
       "brandMatches": 1,
       "hardwareMatches": 1,
-      "score": 18.889010185185185
+      "score": 18.61427622299383
     },
     {
       "title": "Fujifilm is the latest camera maker to warn against hacked firmware",
@@ -616,57 +661,71 @@
       },
       "brandMatches": 2,
       "hardwareMatches": 4,
-      "score": 32.81161820987654
+      "score": 32.53688424768519
     },
     {
-      "title": "Abby’s Gear of the Year: The OM System PEN made me rethink what I need from a camera",
-      "link": "https://www.dpreview.com/opinion/abby-gear-of-the-year-the-om-system-pen/",
-      "date": "Sun, 13 Dec 2026 14:00:00 +0000",
-      "description": "After years of shooting full-frame and medium format, I found myself itching for something smaller.",
-      "source": "DPReview",
-      "sourceWeight": 1.5,
+      "title": "Why a Couple Shoot Should Start With the Safe Shots",
+      "link": "https://fstoppers.com/education/why-couple-shoot-should-start-safe-shots-906009?utm_source=fstoppers&utm_medium=RSS&utm_campaign=rss_feed_articles",
+      "date": "Thu, 17 Dec 2026 05:03:01 -0500\n",
+      "description": "Most couples arrive at a session a little stiff, and the first few minutes decide whether they loosen up or stay that way for the rest of the shoot. Following one beach session on a Canon EOS R6 Mark III from the first frames to the finished edit shows how much of the final gallery comes from pacing, direction, and a handful of small choices in Lightroom. [Read More]",
+      "source": "Fstoppers",
+      "sourceWeight": 1.2,
       "brandCounts": {
-        "OM System": 1
+        "Canon": 1,
+        "ARRI": 1
       },
       "hardwareCounts": {
-        "camera": 1,
-        "full-frame": 1,
-        "medium format": 1
+        "light": 1,
+        "Lightroom": 1
       },
-      "brandMatches": 1,
-      "hardwareMatches": 3,
-      "score": 24.458836574074077
+      "brandMatches": 2,
+      "hardwareMatches": 2,
+      "score": 27.16257869212963
     },
     {
-      "title": "The DPReview team discusses our picks for our 2026 Annual Awards",
-      "link": "https://www.dpreview.com/videos/2026-dpreview-annual-awards-discussion/",
-      "date": "Sat, 12 Dec 2026 14:00:00 +0000",
-      "description": "Go behind the scenes on how we picked this year's winners and why the Product of the Year was so hard to call.",
-      "source": "DPReview",
-      "sourceWeight": 1.5,
+      "title": "Bonnie Parker Said She Didn't Smoke Cigars, but Film the Barrow Gang Left in Joplin Made Her Famous for One",
+      "link": "https://fstoppers.com/historical/bonnie-parker-said-she-didnt-smoke-cigars-film-barrow-gang-left-joplin-made-her-905357?utm_source=fstoppers&utm_medium=RSS&utm_campaign=rss_feed_articles",
+      "date": "Wed, 16 Dec 2026 17:03:01 -0500\n",
+      "description": "Bonnie Parker stands with one foot on the bumper of a 1932 Ford V-8, a revolver in her hand and a cigar clamped in her teeth, beside a Texas license plate that reads 587-956. The Metropolitan Museum of Art, which acquired an original press print of it in 2019, calls the picture \"among the most famous of all American press photographs from the early twentieth century.\" [Read More]",
+      "source": "Fstoppers",
+      "sourceWeight": 1.2,
       "brandCounts": {},
       "hardwareCounts": {},
       "brandMatches": 0,
       "hardwareMatches": 0,
-      "score": 10.125503240740741
+      "score": 10.995912025462964
     },
     {
-      "title": "Dale’s Gear of the Year: The Sony 600mm F6.3 GM made me leave my tripod at home",
-      "link": "https://www.dpreview.com/articles/dale-baskin-2026-gear-of-the-year/",
-      "date": "Sat, 12 Dec 2026 13:00:00 +0000",
-      "description": "After four ultrawide picks, I went long. Sony's sub-1kg super-telephoto is light and well-balanced enough to hand-hold all day, and it made wildlife photography fun again.",
-      "source": "DPReview",
-      "sourceWeight": 1.5,
-      "brandCounts": {
-        "Sony": 2
-      },
+      "title": "6 Photography Products to Be Excited About in 2027",
+      "link": "https://fstoppers.com/gear/6-photography-products-be-excited-about-2027-905757?utm_source=fstoppers&utm_medium=RSS&utm_campaign=rss_feed_articles",
+      "date": "Wed, 16 Dec 2026 12:03:02 -0500\n",
+      "description": "Give me a new lens or a new camera, and I will ask, “What does it do better than my kit?” Regardless of the answer, I will probably dismiss the product and continue being a dinosaur. That said, it’s time to look ahead and get excited about gear that will be hot in 2027. My goal is to mix in gear from large and small brands, some rumored gear, and some things that are scheduled to come out in 2027. I am trying to predict trends as much as I am trying to name things to look out for come 2027. [Rea",
+      "source": "Fstoppers",
+      "sourceWeight": 1.2,
+      "brandCounts": {},
       "hardwareCounts": {
-        "tripod": 1,
-        "light": 1
+        "camera": 1,
+        "lens": 1
       },
-      "brandMatches": 2,
+      "brandMatches": 0,
       "hardwareMatches": 2,
-      "score": 26.111614351851852
+      "score": 16.926471439043212
+    },
+    {
+      "title": "5 Lightroom Tips Hiding in Plain Sight",
+      "link": "https://fstoppers.com/education/5-lightroom-tips-hiding-plain-sight-905969?utm_source=fstoppers&utm_medium=RSS&utm_campaign=rss_feed_articles",
+      "date": "Wed, 16 Dec 2026 11:03:02 -0500\n",
+      "description": "Lightroom's edit panel keeps growing, and if you've ever scrolled past a dozen sliders to reach the two you use on every photo, you already know how much time that costs. The cloud side of Lightroom also has search and preset tools that don't appear when you work from local folders, so it's easy to never see them at all. [Read More]",
+      "source": "Fstoppers",
+      "sourceWeight": 1.2,
+      "brandCounts": {},
+      "hardwareCounts": {
+        "light": 3,
+        "Lightroom": 3
+      },
+      "brandMatches": 0,
+      "hardwareMatches": 6,
+      "score": 28.91258255015432
     },
     {
       "title": "Chasing Fog and Finding a Sunrise With the Leica SL3-P",
@@ -682,7 +741,7 @@
       "hardwareCounts": {},
       "brandMatches": 2,
       "hardwareMatches": 0,
-      "score": 21.159534872685185
+      "score": 20.88480091435185
     },
     {
       "title": "Sigma vs. SongRaw: Which 85mm f/1.2 Lens Wins on Sony?",
@@ -701,7 +760,7 @@
       },
       "brandMatches": 4,
       "hardwareMatches": 4,
-      "score": 43.1317609529321
+      "score": 42.85702699459877
     },
     {
       "title": "Do Camera Settings Still Matter When You Shoot With Flash?",
@@ -718,7 +777,7 @@
       },
       "brandMatches": 0,
       "hardwareMatches": 7,
-      "score": 32.10398317515432
+      "score": 31.829249216820987
     },
     {
       "title": "A Stanford Student Says an AI Model Rebuilt a Shredded Photo and Three Documents in 20 Minutes",
@@ -731,7 +790,7 @@
       "hardwareCounts": {},
       "brandMatches": 0,
       "hardwareMatches": 0,
-      "score": 11.027848915895062
+      "score": 10.753114957561728
     },
     {
       "title": "City Approves £100 Fines for Harassing Filming, Citing 'Auditors' Using Meta Glasses",
@@ -744,7 +803,7 @@
       "hardwareCounts": {},
       "brandMatches": 0,
       "hardwareMatches": 0,
-      "score": 11.024303391203702
+      "score": 10.74956943287037
     },
     {
       "title": "23 Cameras Ranked by Used Prices: Fujifilm Has the Best and the Worst, Panasonic and OM System Trail",
@@ -763,7 +822,7 @@
       },
       "brandMatches": 5,
       "hardwareMatches": 2,
-      "score": 41.937316508487655
+      "score": 41.662582550154326
     },
     {
       "title": "Are Lightroom and Photoshop Tagging Your Photos as AI?",
@@ -780,7 +839,7 @@
       },
       "brandMatches": 0,
       "hardwareMatches": 7,
-      "score": 31.867868206018517
+      "score": 31.593134243827162
     },
     {
       "title": "Do Viewers See Your Photo or Just the Thing in It?",
@@ -795,7 +854,7 @@
       },
       "brandMatches": 0,
       "hardwareMatches": 1,
-      "score": 13.853979317129628
+      "score": 13.579245354938271
     },
     {
       "title": "Why Most Fog Photos Look Murky, and What Fixes Them",
@@ -810,7 +869,7 @@
       },
       "brandMatches": 0,
       "hardwareMatches": 1,
-      "score": 13.826205397376544
+      "score": 13.551471435185183
     },
     {
       "title": "Can a 14-Year-Old Canon 1D X Still Keep Up With Wildlife?",
@@ -828,7 +887,7 @@
       },
       "brandMatches": 2,
       "hardwareMatches": 2,
-      "score": 26.798427619598765
+      "score": 26.523693657407406
     },
     {
       "title": "From Rangefinders to Servo AF: How Camera Focusing Works",
@@ -844,76 +903,77 @@
       },
       "brandMatches": 0,
       "hardwareMatches": 3,
-      "score": 19.770645983796296
+      "score": 19.495912021604937
     },
     {
-      "title": "Why NASA Burns Up Its Worn-Out Nikon Cameras Instead of Bringing Them Home",
-      "link": "https://fstoppers.com/gear/why-nasa-burns-its-worn-out-nikon-cameras-instead-bringing-them-home-905976?utm_source=fstoppers&utm_medium=RSS&utm_campaign=rss_feed_articles",
-      "date": "Mon, 14 Dec 2026 21:47:18 -0500\n",
-      "description": "Nikon D5s that astronauts wear out on the International Space Station don't come back to Earth, according to NASA astronaut Don Pettit, and instead go into a cargo ship full of unneeded items that burns up in the atmosphere. Pettit told a Nikon symposium in Tokyo on Tuesday, December 8, that cargo ships have room to carry new cameras up to the station, but the space for bringing things back down has to go to experiment samples and similar loads. [Read More]",
-      "source": "Fstoppers",
-      "sourceWeight": 1.2,
+      "title": "Hasselblad 65mm f1.7 Review: Their Most Stunning Lens Yet",
+      "link": "https://www.thephoblographer.com/2026/12/17/hasselblad-65mm-f1-7-review-their-most-stunning-lens-yet/",
+      "date": "Thu, 17 Dec 2026 12:00:00 +0000",
+      "description": "The new Hasselblad 65mm f1.7 lens is something that can give you really beautiful image quality. At the same time, the image quality from all of your existing glass is completely inferior and you should shame your past self for every buying them because consumerism says that we should only buy the new gear -- this entire sentence is sarcasm. Yet at the same time, it's also a solid point: this lens is good, but it's not good enough to replace every other lens that you already own. It's not even e",
+      "source": "The Phoblographer",
+      "sourceWeight": 1.1,
       "brandCounts": {
-        "Nikon": 3
+        "Hasselblad": 2
       },
       "hardwareCounts": {
-        "camera": 2
-      },
-      "brandMatches": 3,
-      "hardwareMatches": 2,
-      "score": 31.669785644290123
-    },
-    {
-      "title": "A Photograph of Three Children Identified an Unknown Gettysburg Soldier When His Widow Recognized a Copy",
-      "link": "https://fstoppers.com/historical/photograph-three-children-identified-unknown-gettysburg-soldier-when-his-widow-905352?utm_source=fstoppers&utm_medium=RSS&utm_campaign=rss_feed_articles",
-      "date": "Mon, 14 Dec 2026 17:03:01 -0500\n",
-      "description": "Two boys and a girl sit in a row on a small albumen print that Philadelphia studios copied by the hundreds in the fall of 1863. The older boy wears a checked jacket, the younger one sits on a chair in the middle, and the girl's dress looks like it was cut from the same checked cloth as her brother's jacket. The first copies carried no names, because nobody in Philadelphia knew them. The picture had been found with a Union soldier who fell at Gettysburg on July 1, 1863, and nothing else on him sa",
-      "source": "Fstoppers",
-      "sourceWeight": 1.2,
-      "brandCounts": {
-        "ARRI": 1
-      },
-      "hardwareCounts": {},
-      "brandMatches": 1,
-      "hardwareMatches": 0,
-      "score": 15.60397931712963
-    },
-    {
-      "title": "Doom Now Runs on the Sony a6500, and the Shutter Button Is the Trigger",
-      "link": "https://fstoppers.com/gear/doom-now-runs-sony-a6500-and-shutter-button-trigger-905964?utm_source=fstoppers&utm_medium=RSS&utm_campaign=rss_feed_articles",
-      "date": "Mon, 14 Dec 2026 16:07:34 -0500\n",
-      "description": "A developer has ported Doom to Sony's a6500, turning the 2016 mirrorless camera's shutter button, control wheel, and touchscreen into game controls. The project, posted to GitHub on Friday, December 11, as open-source code under the GPL-2.0 license, plays the game at about 29 frames per second with sound effects and music. [Read More]",
-      "source": "Fstoppers",
-      "sourceWeight": 1.2,
-      "brandCounts": {
-        "Sony": 2
-      },
-      "hardwareCounts": {
-        "camera": 1,
-        "mirrorless": 1
+        "lens": 4
       },
       "brandMatches": 2,
-      "hardwareMatches": 2,
-      "score": 26.59114366898148
+      "hardwareMatches": 4,
+      "score": 33.089658163580246
     },
     {
-      "title": "HYROX Bans Hired Photographers at Its Races, Along With Lenses Longer Than 12 Inches",
-      "link": "https://fstoppers.com/business/hyrox-bans-hired-photographers-its-races-along-lenses-longer-12-inches-905963?utm_source=fstoppers&utm_medium=RSS&utm_campaign=rss_feed_articles",
-      "date": "Mon, 14 Dec 2026 16:07:29 -0500\n",
-      "description": "HYROX, the indoor fitness race built around eight 1-kilometer runs that each lead into a workout station, doesn't allow athletes to hire their own photographers or videographers, and it names Sportograf as its exclusive global photography partner. Friends and family can still photograph and film a race for personal use, but tripods, monopods, external flashes, drones, and lenses longer than 12 inches aren't allowed inside its venues. [Read More]",
-      "source": "Fstoppers",
-      "sourceWeight": 1.2,
+      "title": "What Shutter Speed Do You Need For the Blurry Waterfall Effect?",
+      "link": "https://www.thephoblographer.com/2026/12/17/what-shutter-speed-do-you-need-for-the-blurry-waterfall-effect/",
+      "date": "Thu, 17 Dec 2026 10:00:00 +0000",
+      "description": "Young photographers, when they begin their journey, spend hours trying to figure how to make certain scenes look better. One such fascination is with trying to get blurry waterfall and ocean wave images, since they are not easy to achieve. If you are a young photographer or someone who wants to expand their horizons, then here are a few things that you can do to achieve this effect.",
+      "source": "The Phoblographer",
+      "sourceWeight": 1.1,
       "brandCounts": {},
-      "hardwareCounts": {
-        "lens": 2,
-        "flash": 1,
-        "tripod": 1,
-        "drone": 1,
-        "monopod": 1
-      },
+      "hardwareCounts": {},
       "brandMatches": 0,
-      "hardwareMatches": 6,
-      "score": 28.591124378858023
+      "hardwareMatches": 0,
+      "score": 11.061880385802468
+    },
+    {
+      "title": "The Canon 5D Mk II Was Nearly the Perfect DSLR",
+      "link": "https://www.thephoblographer.com/2026/12/16/canon-5d-mark-ii-nearly-perfect-dslr/",
+      "date": "Wed, 16 Dec 2026 22:00:00 +0000",
+      "description": "The Canon 5D Mark II changed the entire industry, and our Editor in Chief still misses it. It's the camera a career was forged on as a camera tester, and holding it brought a sense of joy every single time.",
+      "source": "The Phoblographer",
+      "sourceWeight": 1.1,
+      "brandCounts": {
+        "Canon": 2
+      },
+      "hardwareCounts": {
+        "camera": 2,
+        "DSLR": 1
+      },
+      "brandMatches": 2,
+      "hardwareMatches": 3,
+      "score": 29.895213719135803
+    },
+    {
+      "title": "Can an AI-Generated Camera Hack Void Your Warranty?",
+      "link": "https://www.thephoblographer.com/2026/12/16/can-an-ai-generated-camera-hack-void-your-warranty/",
+      "date": "Wed, 16 Dec 2026 18:00:00 +0000",
+      "description": "Camera manufacturers such as Fujifilm, Ricoh, Panasonic, and Leica are issuing official statements against the unofficial camera modifications. Over the past few months, spaces such as GitHub, Reddit, and photography forums have seen a wave of photographers and web developers use language models and reverse-engineering tools to build custom firmware and software for popular cameras. Now, brands have taken notice of these camera hacks, and they have issued statements regarding the repercussions o",
+      "source": "The Phoblographer",
+      "sourceWeight": 1.1,
+      "brandCounts": {
+        "Fujifilm": 1,
+        "Panasonic": 1,
+        "Leica": 1,
+        "Ricoh": 1
+      },
+      "hardwareCounts": {
+        "camera": 5,
+        "firmware": 1,
+        "software": 1
+      },
+      "brandMatches": 4,
+      "hardwareMatches": 7,
+      "score": 51.839658163580246
     },
     {
       "title": "Is China Saving Analog Photography?",
@@ -926,7 +986,7 @@
       "hardwareCounts": {},
       "brandMatches": 0,
       "hardwareMatches": 0,
-      "score": 11.003281014660494
+      "score": 10.728547052469136
     },
     {
       "title": "Sigma Found a Way to Fix The Foveon Sensor’s Highlight Issue",
@@ -944,7 +1004,7 @@
       },
       "brandMatches": 2,
       "hardwareMatches": 5,
-      "score": 35.83661434799383
+      "score": 35.561880385802475
     },
     {
       "title": "Phoblographer Members Get $10 Off Street Photography Magazine",
@@ -959,7 +1019,7 @@
       },
       "brandMatches": 0,
       "hardwareMatches": 1,
-      "score": 13.781058792438271
+      "score": 13.506324830246914
     },
     {
       "title": "What Have You Made That People will Talk About in 50 Years?",
@@ -972,7 +1032,7 @@
       "hardwareCounts": {},
       "brandMatches": 0,
       "hardwareMatches": 0,
-      "score": 10.66994768132716
+      "score": 10.395213719135802
     },
     {
       "title": "Yashica Y16 Review: The Happiest I’ve Seen Friends In a While",
@@ -987,7 +1047,7 @@
       },
       "brandMatches": 0,
       "hardwareMatches": 1,
-      "score": 13.503281014660493
+      "score": 13.228547052469134
     },
     {
       "title": "Get the Look of Early Digital Cameras in Today’s Raw Files",
@@ -1004,7 +1064,7 @@
       },
       "brandMatches": 0,
       "hardwareMatches": 4,
-      "score": 22.44772545910494
+      "score": 22.172991496913582
     },
     {
       "title": "CIPA DATA: Compact Cameras Are Winning, But DSLR Sales Slide Down",
@@ -1021,7 +1081,7 @@
       },
       "brandMatches": 0,
       "hardwareMatches": 7,
-      "score": 31.33661434799383
+      "score": 31.061880385802468
     },
     {
       "title": "Traveling With Camera Gear? Plan for Problems Before You Pack",
@@ -1038,7 +1098,7 @@
       },
       "brandMatches": 0,
       "hardwareMatches": 6,
-      "score": 28.11439212577161
+      "score": 27.839658163580246
     },
     {
       "title": "Can Canon Make an R1X? The Case For a High-Resolution Flagship",
@@ -1056,7 +1116,7 @@
       },
       "brandMatches": 3,
       "hardwareMatches": 3,
-      "score": 34.05883657021605
+      "score": 33.78410260802469
     },
     {
       "title": "Where is the Fujifilm GFX 100R? Fujifilm’s Missing Rangefinder",
@@ -1074,7 +1134,7 @@
       },
       "brandMatches": 4,
       "hardwareMatches": 3,
-      "score": 39.003281014660494
+      "score": 38.72854705246914
     },
     {
       "title": "A Dive into Old School Classic Car Culture",
@@ -1087,72 +1147,56 @@
       "hardwareCounts": {},
       "brandMatches": 0,
       "hardwareMatches": 0,
-      "score": 9.836614347993827
+      "score": 9.561880385802468
     },
     {
-      "title": "Francesco Mussida and His Quest to Count the World’s Last Analogue Printing Rooms",
-      "link": "https://www.thephoblographer.com/2026/12/12/francesco-mussida-and-his-quest-count-the-worlds-last-analogue-printing-rooms/",
-      "date": "Sat, 12 Dec 2026 18:00:00 +0000",
-      "description": "Darkrooms around the world are gradually becoming obsolete. One of the reasons is that digital photography is far more inexpensive than running such a space. Realizing how these places are now shrinking at a drastic rate, photographer and darkroom printer Francesco Mussida, began his extensive project, InMyDarkroom. A collaborative series, Mussida, is on a journey to document darkrooms as they exist today; from professional labs to improvised rooms in spare bathrooms and basements. In an exclusi",
-      "source": "The Phoblographer",
-      "sourceWeight": 1.1,
-      "brandCounts": {},
-      "hardwareCounts": {
-        "printer": 1
-      },
-      "brandMatches": 0,
-      "hardwareMatches": 1,
-      "score": 12.781058788580246
-    },
-    {
-      "title": "Sony May Unveil Its First APS-C Global Shutter Sensor Next Year",
-      "link": "https://www.thephoblographer.com/2026/12/12/sony-may-unveil-its-first-aps-c-global-shutter-sensor-next-year/",
-      "date": "Sat, 12 Dec 2026 14:00:00 +0000",
-      "description": "Sony is allegedly working on three new sensors: a 33MP fully stacked full-frame sensor, a 180MP partially stacked medium-format sensor and a 26MP global shutter APS-C sensor. While these options are designed for third-party manufacturers, the global shutter sensor for APS-C format has raised serious concerns for photographers. Interestingly, each of these models will affect the industry as a whole. Why? Well, to find out more, have a look below.",
-      "source": "The Phoblographer",
+      "title": "Hasselblad XCD 65mm f/1.7E Announced at $5,199 as the Brand’s Fastest Standard Prime Yet",
+      "link": "https://www.diyphotography.net/hasselblad-xcd-65mm-f-1-7e-announced-at-5199-as-the-brands-fastest-standard-prime-yet/",
+      "date": "Thu, 17 Dec 2026 12:02:00 +0000",
+      "description": "Hasselblad has announced the XCD 1,7/65E, a new flagship standard prime for its X system cameras. It is the first lens in the new Exclusive... The post Hasselblad XCD 65mm f/1.7E Announced at $5,199 as the Brand’s Fastest Standard Prime Yet appeared first on DIY Photography.",
+      "source": "DIYPhotography",
       "sourceWeight": 1.1,
       "brandCounts": {
-        "Sony": 2
+        "Hasselblad": 3
       },
-      "hardwareCounts": {
-        "sensor": 6,
-        "full-frame": 1,
-        "APS-C": 3
-      },
-      "brandMatches": 2,
-      "hardwareMatches": 10,
-      "score": 49.72550323302469
-    },
-    {
-      "title": "Why Some Photographers Never Put Their Camera Away",
-      "link": "https://www.thephoblographer.com/2026/12/11/leave-lens-cap-off-street-photography/",
-      "date": "Fri, 11 Dec 2026 22:00:00 +0000",
-      "description": "There's a moment after a long shoot when most photographers want to cap the lens and call it done. Some of the best images happen right after that moment -- which is exactly why a few photographers make a habit of never letting it happen.",
-      "source": "The Phoblographer",
-      "sourceWeight": 1.1,
-      "brandCounts": {},
       "hardwareCounts": {
         "camera": 1,
         "lens": 1
       },
-      "brandMatches": 0,
+      "brandMatches": 3,
       "hardwareMatches": 2,
-      "score": 15.50328101080247
+      "score": 32.09012112654321
     },
     {
-      "title": "The 5 Best, Criminally Cheap Lenses to Buy Today",
-      "link": "https://www.thephoblographer.com/2026/12/11/the-5-best-criminally-cheap-lenses-to-buy-today/",
-      "date": "Fri, 11 Dec 2026 18:00:00 +0000",
-      "description": "Good, cheap lenses are hard to come by. There are many options in the third-party Chinese lens market, but not all focal lengths really stand out. To help you choose the best, we will take a dive into our archive to find some gems from over the years. Each of these lenses were rated so well in our reviews that we even bought some of them. And they continue to be our choice despite the years that have passed.",
-      "source": "The Phoblographer",
+      "title": "Hubble Telescope Captures the “Dark Side” of Star Formation",
+      "link": "https://www.diyphotography.net/hubble-telescope-captures-the-dark-side-of-star-formation/",
+      "date": "Wed, 16 Dec 2026 23:57:05 +0000",
+      "description": "The Hubble Space Telescope has photographed two unusual gas and dust concentrations in the constellation Cygnus. These structures sit inside the Northern Coalsack Nebula, where... The post Hubble Telescope Captures the “Dark Side” of Star Formation appeared first on DIY Photography.",
+      "source": "DIYPhotography",
+      "sourceWeight": 1.1,
+      "brandCounts": {},
+      "hardwareCounts": {},
+      "brandMatches": 0,
+      "hardwareMatches": 0,
+      "score": 10.922316342592591
+    },
+    {
+      "title": "You Can Finally Turn Off All Generative AI in Photoshop and Lightroom",
+      "link": "https://www.diyphotography.net/adobe-turn-off-all-generative-ai-in-photoshop-and-lightroom/",
+      "date": "Wed, 16 Dec 2026 17:38:10 +0000",
+      "description": "For all of us who are fed up with generative AI in every possible editing tool, here’s some great news! Photoshop and Lightroom now have... The post You Can Finally Turn Off All Generative AI in Photoshop and Lightroom appeared first on DIY Photography.",
+      "source": "DIYPhotography",
       "sourceWeight": 1.1,
       "brandCounts": {},
       "hardwareCounts": {
-        "lens": 4
+        "light": 3,
+        "Photoshop": 3,
+        "Lightroom": 3,
+        "editing": 1
       },
       "brandMatches": 0,
-      "hardwareMatches": 4,
-      "score": 21.447725455246918
+      "hardwareMatches": 10,
+      "score": 40.83460415123457
     },
     {
       "title": "A Squirrel Ambushing a Baby Owl Wins the Nikon Comedy Wildlife Awards 2026",
@@ -1167,7 +1211,7 @@
       "hardwareCounts": {},
       "brandMatches": 3,
       "hardwareMatches": 0,
-      "score": 26.09918764660494
+      "score": 25.824453688271607
     },
     {
       "title": "Lomography’s New Cine Lens Lets You Dial Up the Swirly Bokeh",
@@ -1182,7 +1226,7 @@
       },
       "brandMatches": 0,
       "hardwareMatches": 3,
-      "score": 20.093558788580246
+      "score": 19.818824830246918
     },
     {
       "title": "That Fujifilm Camera Hack Could Cost You Your Warranty and Your Photos",
@@ -1200,7 +1244,7 @@
       },
       "brandMatches": 3,
       "hardwareMatches": 4,
-      "score": 38.0866143441358
+      "score": 37.81188038580247
     },
     {
       "title": "A Vanished Ice Cathedral and Starlit Nature Wonders Win the 2026 International Landscape Photographer of the Year",
@@ -1213,7 +1257,7 @@
       "hardwareCounts": {},
       "brandMatches": 0,
       "hardwareMatches": 0,
-      "score": 11.082536412037037
+      "score": 10.807802453703705
     },
     {
       "title": "Roman Telescope Captures 2 Million Stars in Carina: A Deep Dive",
@@ -1226,7 +1270,7 @@
       "hardwareCounts": {},
       "brandMatches": 0,
       "hardwareMatches": 0,
-      "score": 11.058836566358025
+      "score": 10.784102608024691
     },
     {
       "title": "Askar Introduces UF300: A 300mm f/1.6 Reflector for Deep-Sky Imaging",
@@ -1239,7 +1283,7 @@
       "hardwareCounts": {},
       "brandMatches": 0,
       "hardwareMatches": 0,
-      "score": 10.879700763888888
+      "score": 10.604966805555556
     },
     {
       "title": "Sony Reportedly Has a 33MP Sensor That Could Make Cameras Much Faster",
@@ -1259,54 +1303,155 @@
       },
       "brandMatches": 3,
       "hardwareMatches": 9,
-      "score": 52.7741143441358
+      "score": 52.49938038580247
     },
     {
-      "title": "7Artisans 23mm T2.9 Floral Bloom Announced: Explosive Bokeh for Trippy and Warped Feel",
-      "link": "https://www.diyphotography.net/7artisans-23mm-floral-bloom-lens-announced/",
-      "date": "Tue, 15 Dec 2026 16:56:43 +0000",
-      "description": "7Artisans has added a new wide-angle option to its Floral Bloom Art Cine series. The 23mm T2.9 is a full-frame PL-mount special effects lens built... The post 7Artisans 23mm T2.9 Floral Bloom Announced: Explosive Bokeh for Trippy and Warped Feel appeared first on DIY Photography.",
-      "source": "DIYPhotography",
-      "sourceWeight": 1.1,
-      "brandCounts": {},
-      "hardwareCounts": {
-        "lens": 1,
-        "mount": 1,
-        "full-frame": 1
-      },
-      "brandMatches": 0,
-      "hardwareMatches": 3,
-      "score": 19.76640986882716
-    },
-    {
-      "title": "A Mystery Canon Camera Has Appeared Ahead of a Possible 2027 Launch",
-      "link": "https://www.diyphotography.net/canon-ds127010-camera-registration/",
-      "date": "Tue, 15 Dec 2026 16:30:00 +0000",
-      "description": "A new Canon camera registered as DS127010 has appeared in China's wireless certification database. The filing confirms Wi-Fi and Bluetooth connectivity but reveals little about the camera's identity or specifications. The post A Mystery Canon Camera Has Appeared Ahead of a Possible 2027 Launch appeared first on DIY Photography.",
-      "source": "DIYPhotography",
-      "sourceWeight": 1.1,
-      "brandCounts": {
-        "Canon": 3
-      },
-      "hardwareCounts": {
-        "camera": 4
-      },
-      "brandMatches": 3,
-      "hardwareMatches": 4,
-      "score": 37.76022545524692
-    },
-    {
-      "title": "Hera Photographs Dimorphos Casting Its Shadow on Didymos",
-      "link": "https://www.diyphotography.net/hera-photographs-dimorphos-casting-its-shadow-on-didymos/",
-      "date": "Tue, 15 Dec 2026 14:00:00 +0000",
-      "description": "The European Space Agency’s Hera spacecraft continues its portrait session with two asteroids. Now, it has photographed a sequence of a small asteroid casting its... The post Hera Photographs Dimorphos Casting Its Shadow on Didymos appeared first on DIY Photography.",
-      "source": "DIYPhotography",
-      "sourceWeight": 1.1,
+      "title": " Is it an alien? Is it AI? No, here’s what these real images of an otherworldly sky spiral actually depict ",
+      "link": "https://www.digitalcameraworld.com/photography/astrophotography/is-it-a-ufo-is-it-ai-no-this-is-what-these-real-photos-of-this-otherworldly-phenomenon-actually-show",
+      "date": "Thu, 17 Dec 2026 12:21:36 +0000",
+      "description": "The images, captured by staff at the W.M. Keck Observatory in Hawaii, show the beautiful, intricate pattern created by a SpaceX rocket’s fuel frozen in the upper reaches of Earth’s atmosphere",
+      "source": "Digital Camera World",
+      "sourceWeight": 1.2,
       "brandCounts": {},
       "hardwareCounts": {},
       "brandMatches": 0,
       "hardwareMatches": 0,
-      "score": 10.72550323302469
+      "score": 11.194658163580247
+    },
+    {
+      "title": " ZY Optics Mitakon Speedmaster 65mm f/1.4 II review: The bokeh beast is back –and now it's even better ",
+      "link": "https://www.digitalcameraworld.com/cameras/lenses/zy-optics-mitakon-speedmaster-65mm-f-1-4-ii-review",
+      "date": "Thu, 17 Dec 2026 12:00:00 +0000",
+      "description": "Affordable AND awesome, the ZY Optics Mitakon Speedmaster 65mm f/1.4 II is faster and cheaper than anything from Fujifilm or Hasselblad",
+      "source": "Digital Camera World",
+      "sourceWeight": 1.2,
+      "brandCounts": {
+        "Fujifilm": 1,
+        "Hasselblad": 1
+      },
+      "hardwareCounts": {},
+      "brandMatches": 2,
+      "hardwareMatches": 0,
+      "score": 21.189658163580244
+    },
+    {
+      "title": " Hasselblad XCD 65E review: WARNING!This lens is so sharp, it almost broke our lab tests ",
+      "link": "https://www.digitalcameraworld.com/cameras/lenses/hasselblad-xcd-65e-review",
+      "date": "Thu, 17 Dec 2026 12:00:00 +0000",
+      "description": "The Hasselblad XCD 65E is the fastest lens Hassy has ever made –and the sharpest standard lens we've ever tested",
+      "source": "Digital Camera World",
+      "sourceWeight": 1.2,
+      "brandCounts": {
+        "Hasselblad": 2
+      },
+      "hardwareCounts": {
+        "lens": 3
+      },
+      "brandMatches": 2,
+      "hardwareMatches": 3,
+      "score": 30.189658163580244
+    },
+    {
+      "title": " Hasselblad launches its fastest ever lens (and it's the second sharpest lens we've ever tested!) ",
+      "link": "https://www.digitalcameraworld.com/cameras/lenses/hasselblad-launches-its-fastest-ever-lens-and-its-the-second-sharpest-lens-weve-ever-tested",
+      "date": "Thu, 17 Dec 2026 12:00:00 +0000",
+      "description": "The Hasselblad XCD 65E is the sharpest standard lens we've ever seen –and marks multiple firsts for the manufacturer",
+      "source": "Digital Camera World",
+      "sourceWeight": 1.2,
+      "brandCounts": {
+        "Hasselblad": 2
+      },
+      "hardwareCounts": {
+        "lens": 3
+      },
+      "brandMatches": 2,
+      "hardwareMatches": 3,
+      "score": 30.189658163580244
+    },
+    {
+      "title": " With two sensors, an f/1.0 lens and 10x hybrid zoom, this $324 night vision camera looks like a wildlife watcher's dream ",
+      "link": "https://www.digitalcameraworld.com/optics/with-two-sensors-an-f-1-0-lens-and-10x-hybrid-zoom-this-us-usd324-night-vision-camera-looks-like-a-wildlife-watchers-dream",
+      "date": "Thu, 17 Dec 2026 10:05:00 +0000",
+      "description": "The world's first dual-lens night vision camera is here – and it's surprisingly affordable",
+      "source": "Digital Camera World",
+      "sourceWeight": 1.2,
+      "brandCounts": {},
+      "hardwareCounts": {
+        "camera": 2,
+        "lens": 2,
+        "sensor": 1
+      },
+      "brandMatches": 0,
+      "hardwareMatches": 5,
+      "score": 26.163037793209877
+    },
+    {
+      "title": " The Canon EOS R1 should have been groundbreaking – instead, I think it's an R3 Mark II in disguise ",
+      "link": "https://www.digitalcameraworld.com/cameras/mirrorless-cameras/the-canon-eos-r1-should-have-been-groundbreaking-instead-i-think-its-an-r3-mark-ii-camera-in-disguise",
+      "date": "Thu, 17 Dec 2026 09:12:28 +0000",
+      "description": "The Canon EOS R1 is an incredible camera, but it's not the flagship we were hoping for",
+      "source": "Digital Camera World",
+      "sourceWeight": 1.2,
+      "brandCounts": {
+        "Canon": 2
+      },
+      "hardwareCounts": {
+        "camera": 1
+      },
+      "brandMatches": 2,
+      "hardwareMatches": 1,
+      "score": 24.150877299382717
+    },
+    {
+      "title": " The Sigma BF set the commercial precedent – this futuristic mirrorless concept camera runs with it ",
+      "link": "https://www.digitalcameraworld.com/cameras/mirrorless-cameras/the-sigma-bf-set-the-commercial-precedent-this-futuristic-mirrorless-concept-camera-runs-with-it",
+      "date": "Thu, 17 Dec 2026 06:15:00 +0000",
+      "description": "The VWFNDR Keirin’s design is arguably even bolder than the Sigma BF – the problem is, it doesn’t exist…",
+      "source": "Digital Camera World",
+      "sourceWeight": 1.2,
+      "brandCounts": {
+        "Sigma": 2
+      },
+      "hardwareCounts": {
+        "camera": 1,
+        "mirrorless": 1
+      },
+      "brandMatches": 2,
+      "hardwareMatches": 2,
+      "score": 27.109797052469133
+    },
+    {
+      "title": " Urth launches Magnetic Essentials Filter Kit Pro: four must-have photo filters with rapid magnetic mounting ",
+      "link": "https://www.digitalcameraworld.com/cameras/lens-filters/urth-launches-magnetic-essentials-filter-kit-pro-four-premium-filters-rapid-magnetic-mounting",
+      "date": "Thu, 17 Dec 2026 00:12:32 +0000",
+      "description": "Say goodbye to fumbling with screw threads when changing filters",
+      "source": "Digital Camera World",
+      "sourceWeight": 1.2,
+      "brandCounts": {},
+      "hardwareCounts": {
+        "filter": 3,
+        "mount": 1
+      },
+      "brandMatches": 0,
+      "hardwareMatches": 4,
+      "score": 23.02589273148148
+    },
+    {
+      "title": " The viral Ricoh GR IV compact camera will cost more in 2027 in Japan. Will other countries follow – again? ",
+      "link": "https://www.digitalcameraworld.com/cameras/compact-cameras/the-viral-ricoh-gr-iv-compact-camera-will-cost-more-in-2027-in-japan-will-other-countries-follow-again",
+      "date": "Wed, 16 Dec 2026 19:58:50 +0000",
+      "description": "The price of the viral Ricoh GR IV compact camera is about to jump in Japan. The last time that happened, the US, UK, Australia and Canada followed suit",
+      "source": "Digital Camera World",
+      "sourceWeight": 1.2,
+      "brandCounts": {
+        "Ricoh": 2
+      },
+      "hardwareCounts": {
+        "camera": 2
+      },
+      "brandMatches": 2,
+      "hardwareMatches": 2,
+      "score": 26.96716587962963
     },
     {
       "title": " \"Core Memory\" takes your own photos and videos and lets you create a sci-fi-like four-dimensional world of your own for you to explore ",
@@ -1319,7 +1464,7 @@
       "hardwareCounts": {},
       "brandMatches": 0,
       "hardwareMatches": 0,
-      "score": 11.199245516975306
+      "score": 10.924511558641974
     },
     {
       "title": " Top 4 compact cameras in Japan are leaving shelves completely empty – despite launching years ago ",
@@ -1334,7 +1479,7 @@
       },
       "brandMatches": 0,
       "hardwareMatches": 3,
-      "score": 20.18842761574074
+      "score": 19.913693657407407
     },
     {
       "title": " Photographer captures \"Burning Bird\" at the exact moment an explosive electrical spark flashes ",
@@ -1349,7 +1494,7 @@
       },
       "brandMatches": 0,
       "hardwareMatches": 1,
-      "score": 14.170410640432097
+      "score": 13.895676682098765
     },
     {
       "title": " At age 26, Nicholas Woodman built GoPro with a rubber band and a disposable film camera. In 2027, he could be stepping down as GoPro’s CEO after nearly 25 years ",
@@ -1366,7 +1511,7 @@
       },
       "brandMatches": 3,
       "hardwareMatches": 1,
-      "score": 29.162710023148147
+      "score": 28.88797606095679
     },
     {
       "title": " Creators pushed back – and Adobe listened. You can now switch off AI in Photoshop and Lightroom. Here’s how to get this new setting ",
@@ -1383,7 +1528,7 @@
       },
       "brandMatches": 0,
       "hardwareMatches": 6,
-      "score": 29.158836566358023
+      "score": 28.884102604166667
     },
     {
       "title": " Updating your Leica SL3? This photographer's firmware nightmare might make you think twice ",
@@ -1400,153 +1545,7 @@
       },
       "brandMatches": 2,
       "hardwareMatches": 2,
-      "score": 27.148443047839507
-    },
-    {
-      "title": " These 3 full-frame cameras are popular and now up to 30% cheaper ",
-      "link": "https://www.digitalcameraworld.com/cameras/mirrorless-cameras/these-3-full-frame-cameras-are-popular-and-now-up-to-30-percent-cheaper",
-      "date": "Wed, 16 Dec 2026 12:58:07 +0000",
-      "description": "Three full-frame mirrorless cameras that make upgrading easy – here are my Canon, Nikon & Sony top picks",
-      "source": "Digital Camera World",
-      "sourceWeight": 1.2,
-      "brandCounts": {
-        "Canon": 1,
-        "Sony": 1,
-        "Nikon": 1
-      },
-      "hardwareCounts": {
-        "camera": 2,
-        "mirrorless": 1,
-        "full-frame": 2
-      },
-      "brandMatches": 3,
-      "hardwareMatches": 5,
-      "score": 41.14451172067901
-    },
-    {
-      "title": " Camera lens pushing \"legendary\" limits isn't No.1 in Japan – it only just makes the Top 10 ",
-      "link": "https://www.digitalcameraworld.com/cameras/lenses/camera-lens-pushing-legendary-limits-isnt-no-1-in-japan-it-only-just-makes-the-top-10",
-      "date": "Wed, 16 Dec 2026 12:08:25 +0000",
-      "description": "The latest best-selling camera lens rankings in Japan reveal that the first lens to bring the legendary Noctilux name to a 35mm focal length managed to reach No.10",
-      "source": "Digital Camera World",
-      "sourceWeight": 1.2,
-      "brandCounts": {},
-      "hardwareCounts": {
-        "camera": 2,
-        "lens": 3
-      },
-      "brandMatches": 0,
-      "hardwareMatches": 5,
-      "score": 26.133007091049382
-    },
-    {
-      "title": " Samsung's Meta-killing smart glasses are here – and there's good news about the rumored subscription –there isn't one! ",
-      "link": "https://www.digitalcameraworld.com/tech/samsungs-meta-killing-smart-glasses-are-here-and-theres-good-news-about-the-rumored-subscription-there-isnt-one",
-      "date": "Wed, 16 Dec 2026 11:59:34 +0000",
-      "description": "Samsung's Intelligent Eyewear enters the ring against Meta, dropping the feature that might have held it back. Is this Gentle Monster now a contender against Ray-Ban?",
-      "source": "Digital Camera World",
-      "sourceWeight": 1.2,
-      "brandCounts": {
-        "Samsung": 2
-      },
-      "hardwareCounts": {},
-      "brandMatches": 2,
-      "hardwareMatches": 0,
-      "score": 21.13095847993827
-    },
-    {
-      "title": " Ice cream sundae or award-winning landscape photo? Check out this incredibly textured shot taken from a plane ",
-      "link": "https://www.digitalcameraworld.com/photography/awards-and-competitions/ice-cream-sundae-or-award-winning-landscape-photo-check-out-this-incredibly-textured-shot-taken-from-a-plane",
-      "date": "Wed, 16 Dec 2026 10:32:07 +0000",
-      "description": "Canadian photographer Junhao Wang was commended in a major photo contest for this shot of delicious-looking landscapes in Brazil",
-      "source": "Digital Camera World",
-      "sourceWeight": 1.2,
-      "brandCounts": {},
-      "hardwareCounts": {},
-      "brandMatches": 0,
-      "hardwareMatches": 0,
-      "score": 11.110715424382716
-    },
-    {
-      "title": " These 61 videos in 3 minutes are the best GoPro shots of 2026, from surfing with dolphins to soccer on top of hot air balloons ",
-      "link": "https://www.digitalcameraworld.com/cameras/action-cameras/these-61-videos-in-3-minutes-are-the-best-gopro-shots-of-2026-from-surfing-with-dolphins-to-soccer-on-top-of-hot-air-balloons",
-      "date": "Wed, 16 Dec 2026 10:26:16 +0000",
-      "description": "GoPro's 3-minute video of the top shots of 2026 is a lesson in spectacular POV and action shots",
-      "source": "Digital Camera World",
-      "sourceWeight": 1.2,
-      "brandCounts": {
-        "GoPro": 2
-      },
-      "hardwareCounts": {},
-      "brandMatches": 2,
-      "hardwareMatches": 0,
-      "score": 21.10936125771605
-    },
-    {
-      "title": " Leica wants to protect its cameras' exclusive Looks, but it could soon give photographers the freedom to create their own ",
-      "link": "https://www.digitalcameraworld.com/tech/apps/leica-wants-to-protect-its-cameras-exclusive-looks-but-it-could-soon-give-photographers-the-freedom-to-create-their-own",
-      "date": "Wed, 16 Dec 2026 08:46:42 +0000",
-      "description": "Custom Leica Looks could soon become a reality, and I think that's a brilliant move",
-      "source": "Digital Camera World",
-      "sourceWeight": 1.2,
-      "brandCounts": {
-        "Leica": 2
-      },
-      "hardwareCounts": {
-        "camera": 1
-      },
-      "brandMatches": 2,
-      "hardwareMatches": 1,
-      "score": 24.086313418209876
-    },
-    {
-      "title": " “The eagle gets a full stomach, and I get the photographs,” says Comedy Wildlife photographer. “We are both quite happy with the current arrangement” ",
-      "link": "https://www.digitalcameraworld.com/photography/awards-and-competitions/the-eagle-gets-a-full-stomach-and-i-get-the-photographs-says-comedy-wildlife-photographer-we-are-both-quite-happy-with-the-current-arrangement",
-      "date": "Wed, 16 Dec 2026 07:15:00 +0000",
-      "description": "Tapani Linnanmäki has been commended at the 2026 Nikon Comedy Wildlife Awards for a striking shot of a white-tailed eagle – believed to be the same animal an his award-winning frame in 2024",
-      "source": "Digital Camera World",
-      "sourceWeight": 1.2,
-      "brandCounts": {
-        "Nikon": 1
-      },
-      "hardwareCounts": {},
-      "brandMatches": 1,
-      "hardwareMatches": 0,
-      "score": 16.065086566358026
-    },
-    {
-      "title": " The Digital Camera World Annual is out now – a book full of great ideas and information for every photographer ",
-      "link": "https://www.digitalcameraworld.com/photography/magazines/the-digital-camera-world-annual-is-out-now-a-book-full-of-great-ideas-and-information-for-every-photographer",
-      "date": "Tue, 15 Dec 2026 21:20:00 +0000",
-      "description": "The best of Digital Camera magazine from the last year distilled into a 132-page special edition",
-      "source": "Digital Camera World",
-      "sourceWeight": 1.2,
-      "brandCounts": {},
-      "hardwareCounts": {
-        "camera": 2
-      },
-      "brandMatches": 0,
-      "hardwareMatches": 2,
-      "score": 16.92735508101852
-    },
-    {
-      "title": " At $469, the lowest-ever price on one of Canon’s smallest mirrorless cameras is even better than Black Friday ",
-      "link": "https://www.digitalcameraworld.com/cameras/mirrorless-cameras/at-usd469-the-lowest-ever-price-on-one-of-canons-smallest-mirrorless-cameras-is-even-better-than-black-friday",
-      "date": "Tue, 15 Dec 2026 20:43:30 +0000",
-      "description": "The Canon EOS R50 V has dropped down to its lowest-ever price at $469 body-only and $699 with a kit lens",
-      "source": "Digital Camera World",
-      "sourceWeight": 1.2,
-      "brandCounts": {
-        "Canon": 2
-      },
-      "hardwareCounts": {
-        "camera": 1,
-        "lens": 1,
-        "mirrorless": 1
-      },
-      "brandMatches": 2,
-      "hardwareMatches": 3,
-      "score": 29.918906006944443
+      "score": 26.873709085648148
     },
     {
       "title": "Reminder: Hasselblad announcement tomorrow",
@@ -1563,7 +1562,7 @@
       },
       "brandMatches": 7,
       "hardwareMatches": 2,
-      "score": 52.161139803240744
+      "score": 51.88640584490741
     },
     {
       "title": "Konica Minolta’s Japanese X account wakes up after 3 years – no, they aren’t making cameras again",
@@ -1578,7 +1577,7 @@
       },
       "brandMatches": 0,
       "hardwareMatches": 3,
-      "score": 19.948018661265433
+      "score": 19.673284702932097
     },
     {
       "title": "Camera manufacturers issue official warnings against AI-assisted custom firmware hacks",
@@ -1594,7 +1593,7 @@
       },
       "brandMatches": 0,
       "hardwareMatches": 5,
-      "score": 25.85312668595679
+      "score": 25.578392727623456
     },
     {
       "title": "What else is new?",
@@ -1615,7 +1614,7 @@
       },
       "brandMatches": 7,
       "hardwareMatches": 5,
-      "score": 60.852914494598764
+      "score": 60.578180536265435
     },
     {
       "title": "Camera hot shoe umbrella: “Protects your camera from rain, snow, sunlight, and… bird poop”",
@@ -1633,7 +1632,7 @@
       },
       "brandMatches": 1,
       "hardwareMatches": 11,
-      "score": 48.607393661265434
+      "score": 48.332659702932105
     },
     {
       "title": "The most expensive cameras and lenses currently sold at B&H",
@@ -1652,7 +1651,7 @@
       },
       "brandMatches": 2,
       "hardwareMatches": 9,
-      "score": 47.586502457561735
+      "score": 47.31176849922839
     },
     {
       "title": "Update on the upcoming Songdian Micro Four Thirds camera and lenses",
@@ -1669,7 +1668,7 @@
       },
       "brandMatches": 0,
       "hardwareMatches": 7,
-      "score": 31.58247467978395
+      "score": 31.307740721450617
     },
     {
       "title": "New Sigma patent aims to expand Foveon sensor dynamic range",
@@ -1686,7 +1685,7 @@
       },
       "brandMatches": 4,
       "hardwareMatches": 4,
-      "score": 42.574527148919756
+      "score": 42.29979319058643
     },
     {
       "title": "Exclusive 20% off Luminar code (on top of the current savings, valid December 10-20)",
@@ -1699,7 +1698,7 @@
       "hardwareCounts": {},
       "brandMatches": 0,
       "hardwareMatches": 0,
-      "score": 10.346965420524691
+      "score": 10.072231462191358
     },
     {
       "title": "The latest Nikon news",
@@ -1717,7 +1716,7 @@
       },
       "brandMatches": 9,
       "hardwareMatches": 4,
-      "score": 67.34418378472222
+      "score": 67.06944982638889
     },
     {
       "title": "The latest Leica news",
@@ -1736,7 +1735,7 @@
       },
       "brandMatches": 4,
       "hardwareMatches": 8,
-      "score": 54.320800297067905
+      "score": 54.04606633873457
     },
     {
       "title": "This new DxO holiday sale brings back Black Friday prices (coupon code included)",
@@ -1749,7 +1748,7 @@
       "hardwareCounts": {},
       "brandMatches": 0,
       "hardwareMatches": 0,
-      "score": 9.634033321759258
+      "score": 9.359299363425926
     },
     {
       "title": "SPINN DESIGN launched a new SWIFT-LOCK GO camera carry system",
@@ -1764,7 +1763,7 @@
       },
       "brandMatches": 0,
       "hardwareMatches": 5,
-      "score": 24.57988594521605
+      "score": 24.305151986882716
     },
     {
       "title": "Four new Hasselblad XCD lenses coming? (65E, 135V, 25V Mark II, 90V Mark II)",
@@ -1783,7 +1782,7 @@
       },
       "brandMatches": 6,
       "hardwareMatches": 5,
-      "score": 54.514708476080244
+      "score": 54.239974517746916
     },
     {
       "title": "Sony 2027 camera sensor roadmap leaks: 33MP full-frame fully stacked, 180MP medium format, and 26MP APS-C global shutter",
@@ -1806,13 +1805,105 @@
       },
       "brandMatches": 4,
       "hardwareMatches": 18,
-      "score": 83.5052640316358
+      "score": 83.23053007330248
+    },
+    {
+      "title": "Save $2,000 USD on the SmallHD ULTRA 10 4K Portable Production Monitor",
+      "link": "https://www.newsshooter.com/2026/12/16/save-2000-usd-on-the-smallhd-ultra-10-4k-portable-production-monitor/",
+      "date": "Thu, 17 Dec 2026 07:54:42 +0000",
+      "description": "You can save $2,000 USD on the SmallHD ULTRA 10 4K Portable Production Monitor and purchase it for $2,699 USD. Key features The SmallHD ULTRA 10 4K Portable Production Monitor features a 2000 cd/m² display for viewing in just about any indoor or outdoor environment. The 10″ monitor features a bright 2000 cd/m² display, a ... Read more The post Save $2,000 USD on the SmallHD ULTRA 10 4K Portable Production Monitor appeared first on Newsshooter.",
+      "source": "Newsshooter",
+      "sourceWeight": 1.1,
+      "brandCounts": {},
+      "hardwareCounts": {
+        "monitor": 5
+      },
+      "brandMatches": 0,
+      "hardwareMatches": 5,
+      "score": 26.032875752314816
+    },
+    {
+      "title": "Shitsukan Tools– color grading plugins for DaVinci Resolve Studio & Final Cut Pro",
+      "link": "https://www.newsshooter.com/2026/12/16/shitsukan-tools-color-grading-plugins-for-davinci-resolve-studio-final-cut-pro/",
+      "date": "Thu, 17 Dec 2026 05:47:10 +0000",
+      "description": "Stephan Wagner, a German cinematographer and colorist, has released Shitsukan Tools, color grading plugins for DaVinci Resolve Studio (Mac and Windows) and Final Cut Pro. According to Stephan, the tools were designed to think like film. Negative and print are calculated for every frame instead of looked up in a LUT, and exposure is set ... Read more The post Shitsukan Tools– color grading plugins for DaVinci Resolve Studio & Final Cut Pro appeared first on Newsshooter.",
+      "source": "Newsshooter",
+      "sourceWeight": 1.1,
+      "brandCounts": {},
+      "hardwareCounts": {
+        "DaVinci Resolve": 3
+      },
+      "brandMatches": 0,
+      "hardwareMatches": 3,
+      "score": 20.003354147376545
+    },
+    {
+      "title": "Video Assist 2.4",
+      "link": "https://www.newsshooter.com/2026/12/16/video-assist-2-4/",
+      "date": "Thu, 17 Dec 2026 05:32:03 +0000",
+      "description": "Video Assist 2.4 adds multicam with dual and quad views so you can monitor, record and playback two cameras from a single iPad. Dual and Quad Views place cameras side by side or can reference previous shots next to the live video feed. Sync Controls keep recording, playback, video tools and metadata matched across every ... Read more The post Video Assist 2.4 appeared first on Newsshooter.",
+      "source": "Newsshooter",
+      "sourceWeight": 1.1,
+      "brandCounts": {},
+      "hardwareCounts": {
+        "camera": 2,
+        "monitor": 1
+      },
+      "brandMatches": 0,
+      "hardwareMatches": 3,
+      "score": 19.999854918981484
+    },
+    {
+      "title": "ARRI Live Production System LPS-1 SUP 1.6.0",
+      "link": "https://www.newsshooter.com/2026/12/16/arri-live-production-system-lps-1-sup-1-6-0/",
+      "date": "Thu, 17 Dec 2026 05:14:41 +0000",
+      "description": "ARRI has released LPS-1 Software Update Package SUP 1.6.0. The LPS-1 Live Production System is the fiber transmission solution forming the backbone of the ALEXA 35 Live – Multicam System and consists of ARRI’s Fiber Base Station (FBS) and Fiber Camera Adaptor (FCA). This update is compatible with all LPS-1 systems and can be downloaded ... Read more The post ARRI Live Production System LPS-1 SUP 1.6.0 appeared first on Newsshooter.",
+      "source": "Newsshooter",
+      "sourceWeight": 1.1,
+      "brandCounts": {
+        "ARRI": 4
+      },
+      "hardwareCounts": {
+        "camera": 1,
+        "software": 1
+      },
+      "brandMatches": 4,
+      "hardwareMatches": 2,
+      "score": 36.99583485725309
+    },
+    {
+      "title": "Why Dune: Part Three Needed to be Shot on 65mm Film",
+      "link": "https://www.newsshooter.com/2026/12/16/why-dune-part-three-needed-to-be-shot-on-65mm-film/",
+      "date": "Thu, 17 Dec 2026 05:07:28 +0000",
+      "description": "Panavision and Warner Bros. have released a video with Director Denis Villeneuve and cinematographer Linus Sandgren ASC, FSF where they break down the visual language of Dune: Part Three, from returning to film and composing for the 2.20 Panavision 65mm frame to using IMAX’s 1.43 format for the desert’s scale and verticality. The filmmakers chose ... Read more The post Why Dune: Part Three Needed to be Shot on 65mm Film appeared first on Newsshooter.",
+      "source": "Newsshooter",
+      "sourceWeight": 1.1,
+      "brandCounts": {},
+      "hardwareCounts": {},
+      "brandMatches": 0,
+      "hardwareMatches": 0,
+      "score": 10.994164332561727
+    },
+    {
+      "title": "CRDBAG Grid Divide 2.0",
+      "link": "https://www.newsshooter.com/2026/12/16/crdbag-grid-divide-2-0/",
+      "date": "Thu, 17 Dec 2026 04:51:47 +0000",
+      "description": "CRDBAG has announced GRID DIVIDE 2.0, a custom-made version of the company’s GRID DIVIDE system, which was designed for specific hard case models. GRID DIVIDE 2.0 is built on the same technology as the existing GRID DIVIDE Universal Kit. The difference is in the fit. Each kit is now made for one specific case model, ... Read more The post CRDBAG Grid Divide 2.0 appeared first on Newsshooter.",
+      "source": "Newsshooter",
+      "sourceWeight": 1.1,
+      "brandCounts": {},
+      "hardwareCounts": {
+        "bag": 3
+      },
+      "brandMatches": 0,
+      "hardwareMatches": 3,
+      "score": 19.990533931327164
     },
     {
       "title": "NANLUX BE Mount Projection Attachment 25°-50°",
       "link": "https://www.newsshooter.com/2026/12/16/nanlux-be-mount-projection-attachment-25-50/",
       "date": "Wed, 16 Dec 2026 12:00:00 +0000",
-      "description": "NANLUX has announced a new NANLITE BE Mount Projection Attachment 25°-50°. It was specifically designed for the NANLUX Evoke 600C, and it is also compatible with Bowens Mount fixtures rated at 800W or below. It is not compatible with NANLITE FC-300B/500B/500C. The BE Mount Projection Attachment 25°–50° (PJ-BE-25-50) gives users the ability to shape and ... Read more The post NANLUX BE Mount Projection Attachment 25°-50° appeared first on Newsshooter.",
+      "description": "NANLUX has announced a new BE Mount Projection Attachment 25°-50°. It was specifically designed for the NANLUX Evoke 600C, and it is also compatible with Bowens Mount fixtures rated at 800W or below. It is not compatible with NANLITE FC-300B/500B/500C. The BE Mount Projection Attachment 25°–50° (PJ-BE-25-50) gives users the ability to shape and control ... Read more The post NANLUX BE Mount Projection Attachment 25°-50° appeared first on Newsshooter.",
       "source": "Newsshooter",
       "sourceWeight": 1.1,
       "brandCounts": {},
@@ -1821,7 +1912,7 @@
       },
       "brandMatches": 0,
       "hardwareMatches": 5,
-      "score": 26.031058784722227
+      "score": 25.75632482638889
     },
     {
       "title": "FUJIFILM Issues Warning About Modified Firmware & my thoughts on camera hacking",
@@ -1840,7 +1931,7 @@
       },
       "brandMatches": 3,
       "hardwareMatches": 9,
-      "score": 52.8883350154321
+      "score": 52.61360106095679
     },
     {
       "title": "Blackmagic Camera 3.6 for iOS",
@@ -1858,7 +1949,7 @@
       },
       "brandMatches": 6,
       "hardwareMatches": 5,
-      "score": 55.873203842592595
+      "score": 55.598469888117286
     },
     {
       "title": "Save $505.80 USD on the SHAPE Compact Revolt Shoulder Baseplate Kit with Follow Focus, Matte Box & Handgrips",
@@ -1871,7 +1962,7 @@
       "hardwareCounts": {},
       "brandMatches": 0,
       "hardwareMatches": 0,
-      "score": 10.87112050925926
+      "score": 10.596386554783951
     },
     {
       "title": "OWC Atlas Dual Reader for CFexpress Type A & SD Cards",
@@ -1888,7 +1979,7 @@
       },
       "brandMatches": 1,
       "hardwareMatches": 1,
-      "score": 18.868801836419756
+      "score": 18.594067881944447
     },
     {
       "title": "Save $320 USD on the ProGrade Digital 960GB CFexpress 4.0 Type A Iridium Memory Card",
@@ -1903,7 +1994,7 @@
       },
       "brandMatches": 0,
       "hardwareMatches": 4,
-      "score": 22.608064953703703
+      "score": 22.333330999228394
     },
     {
       "title": "Save $2,800 USD on the SmallHD Cine 24″ 4K High Bright Pro Monitor",
@@ -1918,7 +2009,7 @@
       },
       "brandMatches": 0,
       "hardwareMatches": 5,
-      "score": 25.606822669753086
+      "score": 25.33208871527778
     },
     {
       "title": "Joseph Petzval 35 T/1.7 Bokeh Control Cine Lens",
@@ -1934,7 +2025,7 @@
       },
       "brandMatches": 0,
       "hardwareMatches": 5,
-      "score": 25.605252453703706
+      "score": 25.330518499228397
     },
     {
       "title": "Blackmagic Design DaVinci Resolve 21.2.2",
@@ -1953,107 +2044,103 @@
       },
       "brandMatches": 6,
       "hardwareMatches": 7,
-      "score": 61.599453842592595
+      "score": 61.324719888117286
     },
     {
-      "title": "Changes to Rules for Carrying Batteries on Airplanes Effective January 2027",
-      "link": "https://www.newsshooter.com/2026/12/14/changes-to-rules-for-carrying-batteries-on-airplanes-effective-january-2027/",
-      "date": "Tue, 15 Dec 2026 00:42:42 +0000",
-      "description": "Airlines and the IATA have announced changes to the rules regarding carrying lithium-ion batteries on aircraft, which will take effect on January 1, 2027. The two main changes confirmed at this time are as follows: Power banks and spare batteries used for cameras, filming equipment, etc., have different classifications and handling conditions for air transport. ... Read more The post Changes to Rules for Carrying Batteries on Airplanes Effective January 2027 appeared first on Newsshooter.",
-      "source": "Newsshooter",
-      "sourceWeight": 1.1,
+      "title": "These shocking street photos from Latin America were made decades ago but their message feels painfully familiar",
+      "link": "https://amateurphotographer.com/book_reviews/these-shocking-street-photos-from-latin-america-were-made-decades-ago-but-their-message-feels-painfully-familiar/",
+      "date": "Thu, 17 Dec 2026 12:38:58 +0000",
+      "description": "Photographer Julio Mitchel’s compelling new book brings together three decades of documentary photography across Latin America, revealing lives shaped by poverty, inequality and political instability. The post These shocking street photos from Latin America were made decades ago but their message feels painfully familiar appeared first on Amateur Photographer.",
+      "source": "Amateur Photographer",
+      "sourceWeight": 1,
       "brandCounts": {},
-      "hardwareCounts": {
-        "camera": 1
-      },
+      "hardwareCounts": {},
       "brandMatches": 0,
-      "hardwareMatches": 1,
-      "score": 13.540943040123457
+      "hardwareMatches": 0,
+      "score": 10.998678221450618
     },
     {
-      "title": "Nikon NDV-6M8DC Dual Vision Camera",
-      "link": "https://www.newsshooter.com/2026/12/14/nikon-ndv-6m8dc-dual-vision-camera/",
-      "date": "Tue, 15 Dec 2026 00:10:24 +0000",
-      "description": "Nikon’s upcoming NDV-6M8DC Dual Vision Camera is a specialized industrial machine-vision camera that was primarily designed for automated factory quality inspection. It has the ability to simultaneously capture a wide-angle shot and a 6× optically magnified close-up at the same time. Even though this is meant for industrial applications, it is an interesting technology, and ... Read more The post Nikon NDV-6M8DC Dual Vision Camera appeared first on Newsshooter.",
-      "source": "Newsshooter",
-      "sourceWeight": 1.1,
+      "title": "Hasselblad ups the ante – new XCD 1,7/65E is its fastest portrait lens ever",
+      "link": "https://amateurphotographer.com/latest/photo-news/hasselblad-ups-the-ante-new-xcd-17-65e-is-its-fastest-portrait-lens-ever/",
+      "date": "Thu, 17 Dec 2026 12:00:00 +0000",
+      "description": "With a bright f/1.7 aperture and newly developed autofocus motor, Hasselblad's latest prime sets new benchmark for the XCD range. The post Hasselblad ups the ante – new XCD 1,7/65E is its fastest portrait lens ever appeared first on Amateur Photographer.",
+      "source": "Amateur Photographer",
+      "sourceWeight": 1,
       "brandCounts": {
-        "Nikon": 3
+        "Hasselblad": 3
       },
       "hardwareCounts": {
-        "camera": 4
+        "lens": 2,
+        "autofocus": 1
       },
       "brandMatches": 3,
-      "hardwareMatches": 4,
-      "score": 37.5334661882716
+      "hardwareMatches": 3,
+      "score": 34.989658159722225
     },
     {
-      "title": "Canon EOS R50 V Mirrorless Camera on sale for $469 USD",
-      "link": "https://www.newsshooter.com/2026/12/14/canon-eos-r50-v-mirrorless-camera-on-sale-for-469-usd/",
-      "date": "Mon, 14 Dec 2026 23:48:38 +0000",
-      "description": "The Canon EOS R50 V Mirrorless Camera is on sale for $469 USD, which is a sizable discount of $250 USD. Key features The Canon EOS R50 V Mirrorless Camera adds UHD 4K60p recording, a vertical tripod mount, and other video-friendly features from the Cinema EOS line to a sleek, brick-like body redesigned to elevate ... Read more The post Canon EOS R50 V Mirrorless Camera on sale for $469 USD appeared first on Newsshooter.",
-      "source": "Newsshooter",
-      "sourceWeight": 1.1,
-      "brandCounts": {
-        "Canon": 4
-      },
-      "hardwareCounts": {
-        "camera": 4,
-        "mirrorless": 4,
-        "tripod": 1,
-        "mount": 1
-      },
-      "brandMatches": 4,
-      "hardwareMatches": 10,
-      "score": 60.52842760802469
-    },
-    {
-      "title": "Save $545 USD on the Sachtler aktiv10 flowtech 100 MS Tripod System",
-      "link": "https://www.newsshooter.com/2026/12/14/save-545-usd-on-the-sachtler-aktiv10-flowtech-100-ms-tripod-system/",
-      "date": "Mon, 14 Dec 2026 23:41:16 +0000",
-      "description": "You can save $545 USD on the Sachtler aktiv10 flowtech 100 MS Tripod System and purchase it for $4,299.95 USD. Key features The aktiv10 flowtech 100 MS Tripod System pairs the activ10 fluid head with the lightweight, carbon fiber flowtech 100 MS tripod with a mid-level spreader. This kit offers lightning-fast SpeedSwap technology, a sideload ... Read more The post Save $545 USD on the Sachtler aktiv10 flowtech 100 MS Tripod System appeared first on Newsshooter.",
-      "source": "Newsshooter",
-      "sourceWeight": 1.1,
+      "title": "Will 2027 be the year the DSLR finally disappears from sale for good?",
+      "link": "https://amateurphotographer.com/latest/opinion/will-2027-be-the-year-the-dslr-finally-disappears-from-sale-for-good/",
+      "date": "Thu, 17 Dec 2026 10:35:00 +0000",
+      "description": "Four more DSLRs have been dropped from the market in 2026, does this mean the end of the DSLR is coming in 2027? The post Will 2027 be the year the DSLR finally disappears from sale for good? appeared first on Amateur Photographer.",
+      "source": "Amateur Photographer",
+      "sourceWeight": 1,
       "brandCounts": {},
       "hardwareCounts": {
-        "tripod": 5,
-        "light": 2
-      },
-      "brandMatches": 0,
-      "hardwareMatches": 7,
-      "score": 31.526722361111112
-    },
-    {
-      "title": "FUJIFILM GFX ETERNA 55 Plus Filmmaking Camera Kit",
-      "link": "https://www.newsshooter.com/2026/12/14/fujifilm-gfx-eterna-55-plus-filmmaking-camera-kit/",
-      "date": "Mon, 14 Dec 2026 23:33:33 +0000",
-      "description": "FUJIFILM has announced a new GFX ETERNA 55 Plus Filmmaking Camera Kit, which further expands the GFX ETERNA 55 Filmmaking Camera lineup. This is the third kit option for the GFX ETERNA 55, and it now joins the Base Kit and the Body Only Kit that was announced last week. In the Plus Filmmaking Camera ... Read more The post FUJIFILM GFX ETERNA 55 Plus Filmmaking Camera Kit appeared first on Newsshooter.",
-      "source": "Newsshooter",
-      "sourceWeight": 1.1,
-      "brandCounts": {
-        "Fujifilm": 3
-      },
-      "hardwareCounts": {
-        "camera": 5
-      },
-      "brandMatches": 3,
-      "hardwareMatches": 5,
-      "score": 40.52493609567902
-    },
-    {
-      "title": "Save $80 USD on the Delkin Devices 256GB PRIME UHS-II SDXC Memory Card",
-      "link": "https://www.newsshooter.com/2026/12/14/save-80-usd-on-the-delkin-devices-256gb-prime-uhs-ii-sdxc-memory-card/",
-      "date": "Mon, 14 Dec 2026 08:16:35 +0000",
-      "description": "The Delkin Devices 256GB PRIME UHS-II SDXC Memory Card is on sale for $119.99 USD, which is a sizeable discount of $80 USD. Key features The PRIME UHS-II SDXC Memory Card has a storage capacity of 256GB and a UHS-II bus to support maximum read speeds of 280 MB/s and maximum write speeds of 150 ... Read more The post Save $80 USD on the Delkin Devices 256GB PRIME UHS-II SDXC Memory Card appeared first on Newsshooter.",
-      "source": "Newsshooter",
-      "sourceWeight": 1.1,
-      "brandCounts": {},
-      "hardwareCounts": {
-        "memory card": 4
+        "DSLR": 4
       },
       "brandMatches": 0,
       "hardwareMatches": 4,
-      "score": 22.312675293209878
+      "score": 22.969982233796294
+    },
+    {
+      "title": "Extraordinary photographs of ordinary things – meet the photographer crafting with light ",
+      "link": "https://amateurphotographer.com/book_reviews/jon-plasse-when-light-falls-photography/",
+      "date": "Thu, 17 Dec 2026 10:21:00 +0000",
+      "description": "When Light Falls gathers together 40 black and white images that explore the dances between light and shadow The post Extraordinary photographs of ordinary things – meet the photographer crafting with light appeared first on Amateur Photographer.",
+      "source": "Amateur Photographer",
+      "sourceWeight": 1,
+      "brandCounts": {},
+      "hardwareCounts": {
+        "light": 4
+      },
+      "brandMatches": 0,
+      "hardwareMatches": 4,
+      "score": 22.96674148919753
+    },
+    {
+      "title": "NASA turns Nikon DSLR into full-frame space fireball – and it’s deliberate!",
+      "link": "https://amateurphotographer.com/latest/photo-news/nikon-d5-dslr-turned-into-full-frame-space-fireball-and-its-deliberate/",
+      "date": "Thu, 17 Dec 2026 08:34:48 +0000",
+      "description": "What do you do if your photography kit is now space junk due to cosmic ray damage? Give it a Viking funeral among the stars… The post NASA turns Nikon DSLR into full-frame space fireball – and it’s deliberate! appeared first on Amateur Photographer.",
+      "source": "Amateur Photographer",
+      "sourceWeight": 1,
+      "brandCounts": {
+        "Nikon": 2
+      },
+      "hardwareCounts": {
+        "DSLR": 2,
+        "full-frame": 2
+      },
+      "brandMatches": 2,
+      "hardwareMatches": 4,
+      "score": 32.9421581558642
+    },
+    {
+      "title": "Adobe is finally letting you turn off ALL generative AI features in Photoshop and Lightroom with a single switch",
+      "link": "https://amateurphotographer.com/latest/photo-news/adobe-is-finally-letting-you-turn-off-all-generative-ai-features-in-photoshop-and-lightroom-with-a-single-switch/",
+      "date": "Wed, 16 Dec 2026 17:22:53 +0000",
+      "description": "It took a massive backlash and an NYT boycott, but in a landmark victory for people with taste, Adobe is rolling out a blanket ‘off’ button for genAI across Creative Cloud. The post Adobe is finally letting you turn off ALL generative AI features in Photoshop and Lightroom with a single switch appeared first on Amateur Photographer.",
+      "source": "Amateur Photographer",
+      "sourceWeight": 1,
+      "brandCounts": {},
+      "hardwareCounts": {
+        "light": 2,
+        "Photoshop": 2,
+        "Lightroom": 2
+      },
+      "brandMatches": 0,
+      "hardwareMatches": 6,
+      "score": 28.731066334876544
     },
     {
       "title": "These remarkable forgotten photos changed how Black America saw itself",
@@ -2066,7 +2153,7 @@
       "hardwareCounts": {},
       "brandMatches": 0,
       "hardwareMatches": 0,
-      "score": 10.993790262345678
+      "score": 10.719056304012346
     },
     {
       "title": "Canon’s cheapest DSLR is now on offer – but should you buy it? I weigh up the pros and cons",
@@ -2083,7 +2170,7 @@
       },
       "brandMatches": 2,
       "hardwareMatches": 3,
-      "score": 29.977760169753086
+      "score": 29.703026211419754
     },
     {
       "title": "I feel dizzy just looking at these epic climbing photos from across the world",
@@ -2096,7 +2183,7 @@
       "hardwareCounts": {},
       "brandMatches": 0,
       "hardwareMatches": 0,
-      "score": 10.949114336419754
+      "score": 10.674380378086418
     },
     {
       "title": "I was wrong about the Canon EOS R100 —here’s why I changed my mind about this beginner camera",
@@ -2114,7 +2201,7 @@
       },
       "brandMatches": 4,
       "hardwareMatches": 3,
-      "score": 39.911382854938275
+      "score": 39.63664889660494
     },
     {
       "title": "20 stunning photographs that show the magic of winter",
@@ -2127,7 +2214,7 @@
       "hardwareCounts": {},
       "brandMatches": 0,
       "hardwareMatches": 0,
-      "score": 10.905827299382716
+      "score": 10.631093341049382
     },
     {
       "title": "Best Fujifilm cameras to buy in 2027: retro-styled mirrorless and compact cameras to give you the Fujifilm look",
@@ -2145,7 +2232,7 @@
       },
       "brandMatches": 5,
       "hardwareMatches": 7,
-      "score": 56.67110507716049
+      "score": 56.39637111882716
     },
     {
       "title": "Latest results reveal the winners and losers as compact camera growth slowing, mirrorless still down, and DSLRs in free fall!",
@@ -2162,7 +2249,7 @@
       },
       "brandMatches": 0,
       "hardwareMatches": 6,
-      "score": 28.650838869598765
+      "score": 28.376104915123456
     },
     {
       "title": "Godox A2 Xenon flash review – the clever little LED light and flash for your iPhone",
@@ -2180,7 +2267,7 @@
       },
       "brandMatches": 2,
       "hardwareMatches": 8,
-      "score": 44.60814211033951
+      "score": 44.3334081558642
     },
     {
       "title": "DON’T buy the Canon PowerShot G7 X Mark III – get one of THESE cameras instead",
@@ -2197,100 +2284,7 @@
       },
       "brandMatches": 3,
       "hardwareMatches": 3,
-      "score": 34.594253221450614
-    },
-    {
-      "title": "Playing GTA VI at the moment? Pause the crime spree for a minute and give this fun side mission a try",
-      "link": "https://amateurphotographer.com/latest/photo-news/playing-gta-vi-at-the-moment-pause-the-crime-spree-for-a-minute-and-give-this-fun-side-mission-a-try/",
-      "date": "Tue, 15 Dec 2026 10:45:00 +0000",
-      "description": "You can do a lot in the GTA VI universe, crime sprees for example. Others have seen the potential of taking photos in the game. The post Playing GTA VI at the moment? Pause the crime spree for a minute and give this fun side mission a try appeared first on Amateur Photographer.",
-      "source": "Amateur Photographer",
-      "sourceWeight": 1,
-      "brandCounts": {},
-      "hardwareCounts": {},
-      "brandMatches": 0,
-      "hardwareMatches": 0,
-      "score": 10.580364332561729
-    },
-    {
-      "title": "Best budget camera phones in 2027: the best cheap phones for photography",
-      "link": "https://amateurphotographer.com/buying-advice/best-budget-camera-phone/",
-      "date": "Mon, 14 Dec 2026 22:31:00 +0000",
-      "description": "I pick the best budget camera phones we've reviewed, with low-cost options to capture great photos and videos. The post Best budget camera phones in 2027: the best cheap phones for photography appeared first on Amateur Photographer.",
-      "source": "Amateur Photographer",
-      "sourceWeight": 1,
-      "brandCounts": {},
-      "hardwareCounts": {
-        "camera": 3
-      },
-      "brandMatches": 0,
-      "hardwareMatches": 3,
-      "score": 19.41045692515432
-    },
-    {
-      "title": "A love letter to New York’s iconic typography – a ‘sign-seeing’ wander through the Big Apple with an iPhone",
-      "link": "https://amateurphotographer.com/book_reviews/a-love-letter-to-new-yorks-iconic-typography-a-sign-seeing-wander-through-the-big-apple-with-an-iphone/",
-      "date": "Mon, 14 Dec 2026 16:30:00 +0000",
-      "description": "Photographer Emma Verhagen expertly displays the Big Apple’s array of unique signs The post A love letter to New York’s iconic typography – a ‘sign-seeing’ wander through the Big Apple with an iPhone appeared first on Amateur Photographer.",
-      "source": "Amateur Photographer",
-      "sourceWeight": 1,
-      "brandCounts": {
-        "Apple": 3
-      },
-      "hardwareCounts": {},
-      "brandMatches": 3,
-      "hardwareMatches": 0,
-      "score": 25.326892110339507
-    },
-    {
-      "title": "Take your photography higher with this new drone – high-end features are now accessible for everybody",
-      "link": "https://amateurphotographer.com/latest/photo-news/take-your-photography-higher-with-this-new-drone-high-end-features-are-now-accessible-for-everybody/",
-      "date": "Mon, 14 Dec 2026 15:00:00 +0000",
-      "description": "Here’s why the brand new 48MP flagship camera drone from electronics expert Ruko will enable your photographic ambitions to reach new heights The post Take your photography higher with this new drone – high-end features are now accessible for everybody appeared first on Amateur Photographer.",
-      "source": "Amateur Photographer",
-      "sourceWeight": 1,
-      "brandCounts": {},
-      "hardwareCounts": {
-        "camera": 1,
-        "drone": 3
-      },
-      "brandMatches": 0,
-      "hardwareMatches": 4,
-      "score": 22.30605877700617
-    },
-    {
-      "title": "Great value Nikon full-frame mirrorless camera is now even cheaper",
-      "link": "https://amateurphotographer.com/latest/photo-news/great-value-nikon-full-frame-mirrorless-camera-is-now-even-cheaper/",
-      "date": "Mon, 14 Dec 2026 14:54:51 +0000",
-      "description": "Already good value, the Nikon Z5 is now even cheaper, making it one of the best budget full-frame cameras out there. The post Great value Nikon full-frame mirrorless camera is now even cheaper appeared first on Amateur Photographer.",
-      "source": "Amateur Photographer",
-      "sourceWeight": 1,
-      "brandCounts": {
-        "Nikon": 3
-      },
-      "hardwareCounts": {
-        "camera": 3,
-        "mirrorless": 2,
-        "full-frame": 3
-      },
-      "brandMatches": 3,
-      "hardwareMatches": 8,
-      "score": 49.30486664737654
-    },
-    {
-      "title": "It’s about time you took better photos of your cat – or dog – try these tips and tricks today",
-      "link": "https://amateurphotographer.com/technique/how-to-photograph-pets-pet-photography-tips/",
-      "date": "Mon, 14 Dec 2026 12:45:00 +0000",
-      "description": "Our guide to pet photography tells you all you need to know from camera settings, equipment, framing and getting the final shot. The post It’s about time you took better photos of your cat – or dog – try these tips and tricks today appeared first on Amateur Photographer.",
-      "source": "Amateur Photographer",
-      "sourceWeight": 1,
-      "brandCounts": {},
-      "hardwareCounts": {
-        "camera": 1
-      },
-      "brandMatches": 0,
-      "hardwareMatches": 1,
-      "score": 13.274808777006173
+      "score": 34.319519266975306
     },
     {
       "title": "New Video: Photographing the Torrent Duck",
@@ -2303,7 +2297,7 @@
       "hardwareCounts": {},
       "brandMatches": 0,
       "hardwareMatches": 0,
-      "score": 10.925981616512345
+      "score": 10.651247662037038
     },
     {
       "title": "Photography News: New TTArtisan 24mm Tilt-Shift, Fujifilm Rumors",
@@ -2321,7 +2315,7 @@
       },
       "brandMatches": 3,
       "hardwareMatches": 1,
-      "score": 28.27587744984568
+      "score": 28.00114349537037
     },
     {
       "title": "Huion Kamvas 13 Gen 3 Review",
@@ -2338,7 +2332,7 @@
       },
       "brandMatches": 0,
       "hardwareMatches": 4,
-      "score": 20.975364332561732
+      "score": 20.700630378086423
     },
     {
       "title": "New Nikon Z70 and Fuji X-T6 Camera Comparisons Added",
@@ -2355,7 +2349,7 @@
       },
       "brandMatches": 3,
       "hardwareMatches": 2,
-      "score": 29.179523283179016
+      "score": 28.904789328703703
     },
     {
       "title": "Photography News: A Busy Week in the Camera World",
@@ -2370,7 +2364,7 @@
       },
       "brandMatches": 0,
       "hardwareMatches": 3,
-      "score": 16.949349672067903
+      "score": 16.674615717592594
     },
     {
       "title": "The Nikon Z70’s Spec-Sheet Struggles",
@@ -2388,7 +2382,7 @@
       },
       "brandMatches": 3,
       "hardwareMatches": 2,
-      "score": 28.51397544367284
+      "score": 28.239241489197532
     },
     {
       "title": "Fuji X-T6 Announced: Faster Focus and Better Handling",
@@ -2407,7 +2401,7 @@
       },
       "brandMatches": 1,
       "hardwareMatches": 3,
-      "score": 20.615044116512347
+      "score": 20.34031016203704
     },
     {
       "title": "Nikon Z70 Announcement: High-Speed, High-Res DX Is Here",
@@ -2426,7 +2420,7 @@
       },
       "brandMatches": 4,
       "hardwareMatches": 5,
-      "score": 41.599122048611115
+      "score": 41.324388094135806
     },
     {
       "title": "An Ode to my Nikon Z6",
@@ -2441,7 +2435,7 @@
       "hardwareCounts": {},
       "brandMatches": 3,
       "hardwareMatches": 0,
-      "score": 21.14629797453704
+      "score": 20.87156402006173
     },
     {
       "title": "Photography News: TTArtisan 12mm f/2.8 Announced, 24-50mm f/2.8 AF Rumor",
@@ -2454,20 +2448,33 @@
       "hardwareCounts": {},
       "brandMatches": 0,
       "hardwareMatches": 0,
-      "score": 5.522085011574074
+      "score": 5.247351057098767
     },
     {
-      "title": "Shadow play: haunting images from a sleep laboratory – in pictures",
-      "link": "https://www.theguardian.com/artanddesign/gallery/2026/dec/16/susan-kae-grant-haunting-images-from-sleep-laboratory-dreams-in-pictures",
-      "date": "Wed, 16 Dec 2026 07:00:31 GMT",
-      "description": "After undergoing sleep research, US photographer Susan kae Grant transformed her eerie, whimsical and evocative dreams into stunning monochrome images Continue reading...",
+      "title": "The man who took a walk through every American state – in pictures",
+      "link": "https://www.theguardian.com/artanddesign/gallery/2026/dec/17/the-man-who-took-a-walk-through-every-american-state-in-pictures",
+      "date": "Thu, 17 Dec 2026 07:00:06 GMT",
+      "description": "Mark Power’s new book Good Morning, America (Volume V) completes an epic travelogue that takes in shapeshifting cities, rural poverty … and the odd angry truck Continue reading...",
       "source": "The Guardian Photography",
       "sourceWeight": 0.9,
       "brandCounts": {},
       "hardwareCounts": {},
       "brandMatches": 0,
       "hardwareMatches": 0,
-      "score": 10.761733931327162
+      "score": 10.8202368595679
+    },
+    {
+      "title": "Rallies in Manila and selfies in the fog: photos of the day – Thursday",
+      "link": "https://www.theguardian.com/world/gallery/2026/dec/17/rallies-in-manila-and-selfies-in-the-fog-photos-of-the-day-thursday",
+      "date": "Thu, 17 Dec 2026 11:39:01 GMT",
+      "description": "The Guardian’s picture editors select photographs, updated throughout the day, from around the world Continue reading...",
+      "source": "The Guardian Photography",
+      "sourceWeight": 0.9,
+      "brandCounts": {},
+      "hardwareCounts": {},
+      "brandMatches": 0,
+      "hardwareMatches": 0,
+      "score": 10.884800902777778
     },
     {
       "title": "Forget a partridge in a pear tree – these free art shows have jailbirds, lovebirds and, well, dead birds",
@@ -2480,7 +2487,20 @@
       "hardwareCounts": {},
       "brandMatches": 0,
       "hardwareMatches": 0,
-      "score": 10.883323437500001
+      "score": 10.60858948302469
+    },
+    {
+      "title": "Shadow play: haunting images from a sleep laboratory – in pictures",
+      "link": "https://www.theguardian.com/artanddesign/gallery/2026/dec/16/susan-kae-grant-haunting-images-from-sleep-laboratory-dreams-in-pictures",
+      "date": "Wed, 16 Dec 2026 07:00:31 GMT",
+      "description": "After undergoing sleep research, US photographer Susan kae Grant transformed her eerie, whimsical and evocative dreams into stunning monochrome images Continue reading...",
+      "source": "The Guardian Photography",
+      "sourceWeight": 0.9,
+      "brandCounts": {},
+      "hardwareCounts": {},
+      "brandMatches": 0,
+      "hardwareMatches": 0,
+      "score": 10.486999976851852
     },
     {
       "title": "Pilgrims, protesters and tea-pickers: photos of the day – Tuesday",
@@ -2493,7 +2513,7 @@
       "hardwareCounts": {},
       "brandMatches": 0,
       "hardwareMatches": 0,
-      "score": 10.630418344907406
+      "score": 10.3556843904321
     },
     {
       "title": "Riding waves and roasting chestnuts – readers’ best photographs",
@@ -2506,7 +2526,7 @@
       "hardwareCounts": {},
       "brandMatches": 0,
       "hardwareMatches": 0,
-      "score": 10.553284857253086
+      "score": 10.278550902777777
     },
     {
       "title": "Northern uproar! Ian Macdonald’s dazzling images of daily life – in pictures",
@@ -2519,7 +2539,7 @@
       "hardwareCounts": {},
       "brandMatches": 0,
       "hardwareMatches": 0,
-      "score": 10.428338869598765
+      "score": 10.153604915123458
     },
     {
       "title": "Bondi remembrance and cathedral choristers: photos of the day – Monday",
@@ -2532,7 +2552,7 @@
       "hardwareCounts": {},
       "brandMatches": 0,
       "hardwareMatches": 0,
-      "score": 10.251633622685185
+      "score": 9.976899668209876
     },
     {
       "title": "From ice cathedrals to alien-like flora: international landscape photographer of the year 2026",
@@ -2545,7 +2565,7 @@
       "hardwareCounts": {},
       "brandMatches": 0,
       "hardwareMatches": 0,
-      "score": 10.170067264660494
+      "score": 9.895333310185185
     },
     {
       "title": "We’ve tried everything to get off our phones. These 15 things work (and make great gifts)",
@@ -2560,7 +2580,7 @@
       },
       "brandMatches": 0,
       "hardwareMatches": 1,
-      "score": 12.973601215277776
+      "score": 12.698867260802471
     },
     {
       "title": "YouTube star Trisha Paytas looks back: ‘I was the perfect test subject for a terrible kind of mutant fame’",
@@ -2573,7 +2593,7 @@
       "hardwareCounts": {},
       "brandMatches": 0,
       "hardwareMatches": 0,
-      "score": 9.858871277006171
+      "score": 9.584137322530866
     },
     {
       "title": "New York City, steam and shadows – in pictures",
@@ -2590,7 +2610,7 @@
       },
       "brandMatches": 1,
       "hardwareMatches": 1,
-      "score": 17.85887127700617
+      "score": 17.584137322530864
     },
     {
       "title": "‘I popped my head round the door to ask a question and saw Dandelion perched by the sink‘: Marlee Riddle’s best phone picture",
@@ -2605,7 +2625,7 @@
       "hardwareCounts": {},
       "brandMatches": 1,
       "hardwareMatches": 0,
-      "score": 14.483960011574075
+      "score": 14.209226057098766
     },
     {
       "title": "The week around the world in 20 pictures",
@@ -2618,7 +2638,7 @@
       "hardwareCounts": {},
       "brandMatches": 0,
       "hardwareMatches": 0,
-      "score": 9.250468499228395
+      "score": 8.975734544753088
     },
     {
       "title": "Blake pops, Lambie bursts, Morris transforms and the Turner has its big moment – the week in art",
@@ -2631,33 +2651,7 @@
       "hardwareCounts": {},
       "brandMatches": 0,
       "hardwareMatches": 0,
-      "score": 9.195927604166666
-    },
-    {
-      "title": "Bondi beach memorial and a new Guggenheim museum: photos of the day – Friday",
-      "link": "https://www.theguardian.com/news/gallery/2026/dec/11/photos-of-the-day-friday",
-      "date": "Fri, 11 Dec 2026 11:55:40 GMT",
-      "description": "The Guardian’s picture editors select photographs, updated throughout the day, from around the world Continue reading...",
-      "source": "The Guardian Photography",
-      "sourceWeight": 0.9,
-      "brandCounts": {},
-      "hardwareCounts": {},
-      "brandMatches": 0,
-      "hardwareMatches": 0,
-      "score": 9.163389023919754
-    },
-    {
-      "title": "Boxing robots and Putin phones it in: photos of the day – Thursday",
-      "link": "https://www.theguardian.com/news/gallery/2026/dec/10/photos-of-the-day-thursday",
-      "date": "Thu, 10 Dec 2026 23:05:20 GMT",
-      "description": "The Guardian’s picture editors select photographs, updated throughout the day, from around the world Continue reading...",
-      "source": "The Guardian Photography",
-      "sourceWeight": 0.9,
-      "brandCounts": {},
-      "hardwareCounts": {},
-      "brandMatches": 0,
-      "hardwareMatches": 0,
-      "score": 8.985071122685186
+      "score": 8.921193649691357
     },
     {
       "title": "Afro-Ecuadoreans Maintain Identity Through Spiritual Practices",
@@ -2859,6 +2853,19 @@
       "score": 0.9
     },
     {
+      "title": "A new edition of Paul Graham’s New Europe",
+      "link": "https://www.1854.photography/2026/12/new-new-europe/",
+      "date": "Thu, 17 Dec 2026 10:00:51 +0000",
+      "description": "First released in 1993, Paul Graham's celebrated New Europe is being republished by MACK this spring The post A new edition of Paul Graham’s New Europe appeared first on 1854 Photography.",
+      "source": "British Journal of Photography",
+      "sourceWeight": 0.9,
+      "brandCounts": {},
+      "hardwareCounts": {},
+      "brandMatches": 0,
+      "hardwareMatches": 0,
+      "score": 10.86207713734568
+    },
+    {
       "title": "The Image Complex",
       "link": "https://www.1854.photography/2026/12/image-complex/",
       "date": "Tue, 15 Dec 2026 13:00:47 +0000",
@@ -2869,7 +2876,7 @@
       "hardwareCounts": {},
       "brandMatches": 0,
       "hardwareMatches": 0,
-      "score": 10.511795655864198
+      "score": 10.237061705246914
     },
     {
       "title": "Li Yong wins at Jimei x Arles Photo Festival",
@@ -2882,7 +2889,7 @@
       "hardwareCounts": {},
       "brandMatches": 0,
       "hardwareMatches": 0,
-      "score": 10.49078099537037
+      "score": 10.216047044753086
     },
     {
       "title": "Long Jiang’s The Mechanical Self",
@@ -2895,7 +2902,7 @@
       "hardwareCounts": {},
       "brandMatches": 0,
       "hardwareMatches": 0,
-      "score": 10.451980841049382
+      "score": 10.177246890432098
     },
     {
       "title": "‘London’s Ours! Images from the  Greater London Council 1981–1986‘ revisits the radical visual politics of the 1980s",
@@ -2908,7 +2915,7 @@
       "hardwareCounts": {},
       "brandMatches": 0,
       "hardwareMatches": 0,
-      "score": 9.553500902777778
+      "score": 9.278766948302469
     },
     {
       "title": "Sasha Kurmaz’s Red Horse is an unrelenting, first-hand reflection on the war in Ukraine",
@@ -2921,7 +2928,7 @@
       "hardwareCounts": {},
       "brandMatches": 0,
       "hardwareMatches": 0,
-      "score": 8.553331149691358
+      "score": 8.27859719521605
     },
     {
       "title": "Isabelle Caplain wins the Belmond Photo Award",
@@ -2934,7 +2941,7 @@
       "hardwareCounts": {},
       "brandMatches": 0,
       "hardwareMatches": 0,
-      "score": 7.789619729938272
+      "score": 7.514885775462964
     },
     {
       "title": "Mory documents the emotional and physical toll endured on the migration route out of war-torn Sudan",
@@ -2947,7 +2954,7 @@
       "hardwareCounts": {},
       "brandMatches": 0,
       "hardwareMatches": 0,
-      "score": 7.220055686728395
+      "score": 6.9453217322530865
     },
     {
       "title": "New York-based collective Khajistan on how it archives print and visual culture from the SWANA region",
@@ -2960,7 +2967,7 @@
       "hardwareCounts": {},
       "brandMatches": 0,
       "hardwareMatches": 0,
-      "score": 6.220125131172839
+      "score": 5.945391176697532
     },
     {
       "title": "Nan Goldin: You Never Did Anything Wrong opens at Hayward Gallery",
@@ -2973,20 +2980,7 @@
       "hardwareCounts": {},
       "brandMatches": 0,
       "hardwareMatches": 0,
-      "score": 5.549330378086419
-    },
-    {
-      "title": "’Josef Koudelka: Diaries’ offers insight into the itinerant life and artistic ways of the Czech photographer",
-      "link": "https://www.1854.photography/2026/11/josef-koudelka-diaries-offers-insight-into-the-itinerant-life-and-artistic-ways-of-the-czech-photographer/",
-      "date": "Sat, 28 Nov 2026 16:00:15 +0000",
-      "description": "Compiling the many journals the Czech photographer made during his travels in exile, Josef Koudelka: Diaries offers a glimpse into a unique creative mind, his unconventional practice and revered images The post ’Josef Koudelka: Diaries’ offers insight into the itinerant life and artistic ways of the Czech photographer appeared first on 1854 Photography.",
-      "source": "British Journal of Photography",
-      "sourceWeight": 0.9,
-      "brandCounts": {},
-      "hardwareCounts": {},
-      "brandMatches": 0,
-      "hardwareMatches": 0,
-      "score": 4.8866721990740745
+      "score": 5.274596423611112
     },
     {
       "title": "Aperture’s Must-Read Features of 2026",
@@ -3001,7 +2995,7 @@
       },
       "brandMatches": 0,
       "hardwareMatches": 1,
-      "score": 13.433261705246915
+      "score": 13.158527750771606
     },
     {
       "title": "Rima Samman Makes Colors Sing",
@@ -3014,7 +3008,7 @@
       "hardwareCounts": {},
       "brandMatches": 0,
       "hardwareMatches": 0,
-      "score": 10.194176057098765
+      "score": 9.919442102623458
     },
     {
       "title": "Tracing the Interior Worlds of Mexico City’s Teenagers",
@@ -3027,7 +3021,7 @@
       "hardwareCounts": {},
       "brandMatches": 0,
       "hardwareMatches": 0,
-      "score": 10.192798742283951
+      "score": 9.918064787808643
     },
     {
       "title": "Polly Brown Decodes Secret Handshakes and Gestures",
@@ -3040,7 +3034,7 @@
       "hardwareCounts": {},
       "brandMatches": 0,
       "hardwareMatches": 0,
-      "score": 10.192752445987654
+      "score": 9.918018491512347
     },
     {
       "title": "Ron Howard on Making a Portrait of Richard Avedon ",
@@ -3053,7 +3047,7 @@
       "hardwareCounts": {},
       "brandMatches": 0,
       "hardwareMatches": 0,
-      "score": 9.17233963734568
+      "score": 8.897605682870372
     },
     {
       "title": "How Women Photographers Project Desire and Freedom in Beirut",
@@ -3066,7 +3060,7 @@
       "hardwareCounts": {},
       "brandMatches": 0,
       "hardwareMatches": 0,
-      "score": 6.450815717592593
+      "score": 6.176081763117284
     },
     {
       "title": "Justine Kurland’s Self-Reckoning with Photography",
@@ -3079,7 +3073,7 @@
       "hardwareCounts": {},
       "brandMatches": 0,
       "hardwareMatches": 0,
-      "score": 5.851595038580246
+      "score": 5.576861084104938
     },
     {
       "title": "32 Inspiring Photobooks to Give this Holiday Season",
@@ -3092,7 +3086,7 @@
       "hardwareCounts": {},
       "brandMatches": 0,
       "hardwareMatches": 0,
-      "score": 3.4513211188271598
+      "score": 3.1765871643518517
     },
     {
       "title": "How Can Photographs Inspire Social Change?",
@@ -3105,7 +3099,7 @@
       "hardwareCounts": {},
       "brandMatches": 0,
       "hardwareMatches": 0,
-      "score": 3.1724476620370368
+      "score": 2.8977137075617287
     },
     {
       "title": "The Camera Obscura Turns Photography’s History Upside Down",
@@ -3120,7 +3114,102 @@
       },
       "brandMatches": 0,
       "hardwareMatches": 1,
-      "score": 5.161436859567901
+      "score": 4.886702905092592
+    },
+    {
+      "title": "Images Publishing : Russell James : It’s About Time",
+      "link": "https://loeildelaphotographie.com/en/images-publishing-russell-james-its-about-time/",
+      "date": "Thu, 17 Dec 2026 06:00:32 +0000",
+      "description": "Released by Images Publishing, It’s About Time spans three decades of Russell James’s photography, tracing a journey from the Australian Outback to the world […] Cet article Images Publishing : Russell James : It’s About Time est apparu en premier sur The Eye of Photography Magazine.",
+      "source": "The Eye of Photography",
+      "sourceWeight": 0.8,
+      "brandCounts": {},
+      "hardwareCounts": {},
+      "brandMatches": 0,
+      "hardwareMatches": 0,
+      "score": 10.706448275462963
+    },
+    {
+      "title": "Kehrer Verlag : Gilles Mingasson : Tokyo (Un)Explained",
+      "link": "https://loeildelaphotographie.com/en/kehrer-verlag-gilles-mingasson-tokyo-unexplained/",
+      "date": "Thu, 17 Dec 2026 05:58:13 +0000",
+      "description": "Kehrer Verlag publishes Tokyo (Un)Explained by Gilles Mingasson. While on assignment in Tokyo, the photojournalist ventured beyond the city’s familiar urban spectacle into the […] Cet article Kehrer Verlag : Gilles Mingasson : Tokyo (Un)Explained est apparu en premier sur The Eye of Photography Magazine.",
+      "source": "The Eye of Photography",
+      "sourceWeight": 0.8,
+      "brandCounts": {},
+      "hardwareCounts": {},
+      "brandMatches": 0,
+      "hardwareMatches": 0,
+      "score": 10.705912010030865
+    },
+    {
+      "title": "Musée du Louvre : Louvre Photo",
+      "link": "https://loeildelaphotographie.com/en/musee-du-louvre-louvre-photo/",
+      "date": "Thu, 17 Dec 2026 05:56:28 +0000",
+      "description": "L’ouverture du Louvre en 1793 a précédé de quelques décennies la naissance de la photographie. Le musée a constitué un berceau fécond d’inspiration pour […] Cet article Musée du Louvre : Louvre Photo est apparu en premier sur The Eye of Photography Magazine.",
+      "source": "The Eye of Photography",
+      "sourceWeight": 0.8,
+      "brandCounts": {},
+      "hardwareCounts": {},
+      "brandMatches": 0,
+      "hardwareMatches": 0,
+      "score": 10.705506917438273
+    },
+    {
+      "title": "Jean-Yves Donati & Eric Heilmann – Tout regarder ne rien voir",
+      "link": "https://loeildelaphotographie.com/en/jean-yves-donati-eric-heilmann-tout-regarder-ne-rien-voir/",
+      "date": "Thu, 17 Dec 2026 05:54:07 +0000",
+      "description": "Photographer Jean-Yves Donati and Professor Eric Heilmann, whose research focuses on the police’s use of information technology—and video surveillance in particular—have just published a […] Cet article Jean-Yves Donati & Eric Heilmann – Tout regarder ne rien voir est apparu en premier sur The Eye of Photography Magazine.",
+      "source": "The Eye of Photography",
+      "sourceWeight": 0.8,
+      "brandCounts": {},
+      "hardwareCounts": {},
+      "brandMatches": 0,
+      "hardwareMatches": 0,
+      "score": 10.704962935956791
+    },
+    {
+      "title": "Best of March 2026 : Taschen : Albert Watson : KAOS, Light and the Obsession with the Gaze",
+      "link": "https://loeildelaphotographie.com/en/best-of-march-2026-taschen-albert-watson-kaos-light-and-the-obsession-with-the-gaze/",
+      "date": "Thu, 17 Dec 2026 05:52:00 +0000",
+      "description": "Archives – March 10, 2026 Albert Watson is not just a photographer: he is an explorer of reality, an architect of icons, and manipulator […] Cet article Best of March 2026 : Taschen : Albert Watson : KAOS, Light and the Obsession with the Gaze est apparu en premier sur The Eye of Photography Magazine.",
+      "source": "The Eye of Photography",
+      "sourceWeight": 0.8,
+      "brandCounts": {},
+      "hardwareCounts": {
+        "light": 2
+      },
+      "brandMatches": 0,
+      "hardwareMatches": 2,
+      "score": 16.704472966820987
+    },
+    {
+      "title": "Best of March 2026 : Gallerie d’Italia : Nick Brandt : The day may break – The light at the end of the day",
+      "link": "https://loeildelaphotographie.com/en/archives-gallerie-ditalia-nick-brandt-the-day-may-break-the-light-at-the-end-of-the-day/",
+      "date": "Thu, 17 Dec 2026 05:50:23 +0000",
+      "description": "Archives – March 10, 2026 The exhibition The Day May Break – The light at the end of the day, curated by Arianna Rinaldo, […] Cet article Best of March 2026 : Gallerie d’Italia : Nick Brandt : The day may break – The light at the end of the day est apparu en premier sur The Eye of Photography Magazine.",
+      "source": "The Eye of Photography",
+      "sourceWeight": 0.8,
+      "brandCounts": {},
+      "hardwareCounts": {
+        "light": 3
+      },
+      "brandMatches": 0,
+      "hardwareMatches": 3,
+      "score": 19.704098738425927
+    },
+    {
+      "title": "Best of March 2026 : Palazzo Citterio : Giovanni Gastel. Rewind. A chance to explore the author’s work in greater depth",
+      "link": "https://loeildelaphotographie.com/en/best-of-march-2026-palazzo-citterio-giovanni-gastel-rewind-a-chance-to-explore-the-authors-work-in-greater-depth/",
+      "date": "Thu, 17 Dec 2026 05:48:07 +0000",
+      "description": "Archives – March 3, 2026 The exhibition dedicated to Giovanni Gastel at the Palazzo Citterio in Milan comes as a surprise for its visual […] Cet article Best of March 2026 : Palazzo Citterio : Giovanni Gastel. Rewind. A chance to explore the author’s work in greater depth est apparu en premier sur The Eye of Photography Magazine.",
+      "source": "The Eye of Photography",
+      "sourceWeight": 0.8,
+      "brandCounts": {},
+      "hardwareCounts": {},
+      "brandMatches": 0,
+      "hardwareMatches": 0,
+      "score": 10.703574047067901
     },
     {
       "title": "Beyond the print : Interview with Fiammetta Horvat by Nadine Dinter",
@@ -3133,7 +3222,7 @@
       "hardwareCounts": {},
       "brandMatches": 0,
       "hardwareMatches": 0,
-      "score": 10.647914483024692
+      "score": 10.373180528549383
     },
     {
       "title": "The Villa 13A : Dakar Génération 2026",
@@ -3146,7 +3235,7 @@
       "hardwareCounts": {},
       "brandMatches": 0,
       "hardwareMatches": 0,
-      "score": 10.647277908950617
+      "score": 10.37254395447531
     },
     {
       "title": "Group exhibition at ‘L’Enfant Sauvage’ in Brussels",
@@ -3159,100 +3248,7 @@
       "hardwareCounts": {},
       "brandMatches": 0,
       "hardwareMatches": 0,
-      "score": 10.64688824845679
-    },
-    {
-      "title": "Taschen : Darren Almond : Fullmoon",
-      "link": "https://loeildelaphotographie.com/en/taschen-darren-almond-fullmoon/",
-      "date": "Wed, 16 Dec 2026 05:54:14 +0000",
-      "description": "In Fullmoon, published by Taschen, the conceptual meets the poetic: in more than 370 photographs, British artist Darren Almond captures landscapes around the globe, under the particular […] Cet article Taschen : Darren Almond : Fullmoon est apparu en premier sur The Eye of Photography Magazine.",
-      "source": "The Eye of Photography",
-      "sourceWeight": 0.8,
-      "brandCounts": {},
-      "hardwareCounts": {},
-      "brandMatches": 0,
-      "hardwareMatches": 0,
-      "score": 10.646390563271606
-    },
-    {
-      "title": "Best of February 2026 : Hôtel de Ville de Paris : Hommage To Sebastião Salgado",
-      "link": "https://loeildelaphotographie.com/en/best-of-february-2026-hotel-de-ville-de-paris-hommage-to-sebastiao-salgado/",
-      "date": "Wed, 16 Dec 2026 05:52:47 +0000",
-      "description": "Archives – February 25, 2026 The city of Paris is paying tribute to internationally renowned Brazilian photographer Sebastião Salgado, who died last year on […] Cet article Best of February 2026 : Hôtel de Ville de Paris : Hommage To Sebastião Salgado est apparu en premier sur The Eye of Photography Magazine.",
-      "source": "The Eye of Photography",
-      "sourceWeight": 0.8,
-      "brandCounts": {},
-      "hardwareCounts": {},
-      "brandMatches": 0,
-      "hardwareMatches": 0,
-      "score": 10.646054915123457
-    },
-    {
-      "title": "Best of February 2026 : Morrison Hotel Gallery New York : Romance : A Love Letter to The Douglas Kirkland Archive",
-      "link": "https://loeildelaphotographie.com/en/best-of-february-2026-morrison-hotel-gallery-new-york-romance-a-love-letter-to-the-douglas-kirkland-archive/",
-      "date": "Wed, 16 Dec 2026 05:50:50 +0000",
-      "description": "Archives – February 2, 2026 Morrison Hotel Gallery New York presents Romance: A Love Letter to The Douglas Kirkland Archive, an intimate exhibition celebrating […] Cet article Best of February 2026 : Morrison Hotel Gallery New York : Romance : A Love Letter to The Douglas Kirkland Archive est apparu en premier sur The Eye of Photography Magazine.",
-      "source": "The Eye of Photography",
-      "sourceWeight": 0.8,
-      "brandCounts": {},
-      "hardwareCounts": {},
-      "brandMatches": 0,
-      "hardwareMatches": 0,
-      "score": 10.64560352623457
-    },
-    {
-      "title": "Galerie GADCOLLECTION : Mineko Orisaku : まほらまMahorama – A wonderful place",
-      "link": "https://loeildelaphotographie.com/en/galerie-gadcollection-mineko-orisaku-mahorama/",
-      "date": "Tue, 15 Dec 2026 06:00:51 +0000",
-      "description": "With Mahorama, presented by Galerie GADCOLLECTION, Mineko Orisaku invites us to discover a singular vision of landscape, in which photography goes beyond its primary […] Cet article Galerie GADCOLLECTION : Mineko Orisaku : まほらまMahorama – A wonderful place est apparu en premier sur The Eye of Photography Magazine.",
-      "source": "The Eye of Photography",
-      "sourceWeight": 0.8,
-      "brandCounts": {},
-      "hardwareCounts": {},
-      "brandMatches": 0,
-      "hardwareMatches": 0,
-      "score": 10.314588865740742
-    },
-    {
-      "title": "Mapfre Foundation Opens Call for Applications for Chief Curator of Photography",
-      "link": "https://loeildelaphotographie.com/en/mapfre-foundation-opens-call-for-applications-for-chief-curator-of-photography/",
-      "date": "Tue, 15 Dec 2026 06:00:50 +0000",
-      "description": "Bringing knowledge, art, and culture to society has been one of the Fundación Mapfre’s main aims for nearly four decades. Since 2009, we have […] Cet article Mapfre Foundation Opens Call for Applications for Chief Curator of Photography est apparu en premier sur The Eye of Photography Magazine.",
-      "source": "The Eye of Photography",
-      "sourceWeight": 0.8,
-      "brandCounts": {},
-      "hardwareCounts": {},
-      "brandMatches": 0,
-      "hardwareMatches": 0,
-      "score": 10.31458500771605
-    },
-    {
-      "title": "Fahey/Klein Gallery : Ruven Afanador : Grand Illusion Photographs",
-      "link": "https://loeildelaphotographie.com/en/fahey-klein-gallery-ruven-afanador-grand-illusion-photographs/",
-      "date": "Tue, 15 Dec 2026 05:58:56 +0000",
-      "description": "Fahey/Klein Gallery presents Ruven Afanador: Grand Illusion Photographs, the first exhibition dedicated exclusively to the fashion photography of Ruven Afanador. Celebrated for his extensive editorial […] Cet article Fahey/Klein Gallery : Ruven Afanador : Grand Illusion Photographs est apparu en premier sur The Eye of Photography Magazine.",
-      "source": "The Eye of Photography",
-      "sourceWeight": 0.8,
-      "brandCounts": {},
-      "hardwareCounts": {},
-      "brandMatches": 0,
-      "hardwareMatches": 0,
-      "score": 10.314145192901234
-    },
-    {
-      "title": "Hope 93 Gallery : Misan Harriman : We Know Ourselves",
-      "link": "https://loeildelaphotographie.com/en/hope-93-gallery-misan-harriman-we-know-ourselves/",
-      "date": "Tue, 15 Dec 2026 05:56:20 +0000",
-      "description": "Misan Harriman unveils a new exhibition at Hope 93 Gallery that celebrates Carnival’s joy, resistance, and humanity. For years, internationally acclaimed photographer and filmmaker […] Cet article Hope 93 Gallery : Misan Harriman : We Know Ourselves est apparu en premier sur The Eye of Photography Magazine.",
-      "source": "The Eye of Photography",
-      "sourceWeight": 0.8,
-      "brandCounts": {
-        "ARRI": 3
-      },
-      "hardwareCounts": {},
-      "brandMatches": 3,
-      "hardwareMatches": 0,
-      "score": 25.31354334104938
+      "score": 10.372154293981483
     },
     {
       "title": "Other Joys",
@@ -3265,7 +3261,7 @@
       "hardwareCounts": {},
       "brandMatches": 0,
       "hardwareMatches": 0,
-      "score": 7.564392106481481
+      "score": 7.289658152006172
     },
     {
       "title": "Rhi-Entry: The Photographer Who Almost Went to the Moon",
@@ -3278,7 +3274,7 @@
       "hardwareCounts": {},
       "brandMatches": 0,
       "hardwareMatches": 0,
-      "score": 5.231058773148148
+      "score": 4.956324818672839
     },
     {
       "title": "Still Hell’s Kitchen",
@@ -3291,7 +3287,7 @@
       "hardwareCounts": {},
       "brandMatches": 0,
       "hardwareMatches": 0,
-      "score": 4.564392106481482
+      "score": 4.289658152006172
     },
     {
       "title": "LensCulture’s Big List: Favorite Photobooks of 2026",
@@ -3306,7 +3302,7 @@
       },
       "brandMatches": 0,
       "hardwareMatches": 1,
-      "score": 3.897725439814815
+      "score": 3.8
     },
     {
       "title": "Mountain Black Heart",
